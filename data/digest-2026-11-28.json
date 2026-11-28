@@ -1,0 +1,46 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1333877",
+    "platform": "producthunt",
+    "title": "Stacktrace",
+    "author": "Nico Lumma",
+    "url": "https://www.producthunt.com/products/stacktrace",
+    "updated": "2026-11-27T14:38:05-08:00",
+    "body": "Real-time steering and guardrails for AI agents",
+    "score": 1.1,
+    "ageHours": 20.9,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "B2B dev-tools launch on PH with a clear enterprise angle, so the founder likely has budget and visibility among other SaaS founders.",
+      "potential": 6,
+      "options": [
+        "Congrats on the launch, guardrails for agents is a real pain right now. Who's the first person on the team you picture signing up: the ML engineer building the agent, or the platform lead who got burned once by a runaway one?",
+        "Congrats on shipping. Quick positioning question: are you framing this as an observability tool with guardrails bolted on, or as a control layer that happens to log? In my experience those land very differently with buyers, curious which one you've found converts better."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1333878",
+    "platform": "producthunt",
+    "title": "OpenCrawl",
+    "author": "Nico Lumma",
+    "url": "https://www.producthunt.com/products/opencrawl",
+    "updated": "2026-11-27T14:38:08-08:00",
+    "body": "Multiplayer for your coding agents",
+    "score": 1.1,
+    "ageHours": 20.9,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Launching a dev tool for coding agents, likely a founder-led team that will need landing page and onboarding polish soon if traction builds.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch. Curious about the first-run experience: when two agents collide on the same file, what does the user actually see? That moment feels like where trust in the product gets made or broken.",
+        "Positioning question: are you going after solo devs running multiple agents, or teams whose agents need to coordinate? The tagline reads like the second but the name hints at the first, and the homepage will convert very differently depending on which you lead with."
+      ]
+    }
+  }
+]
