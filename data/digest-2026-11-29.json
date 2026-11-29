@@ -1,0 +1,24 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1333880",
+    "platform": "producthunt",
+    "title": "Munito AI",
+    "author": "Nico Lumma",
+    "url": "https://www.producthunt.com/products/munito-ai",
+    "updated": "2026-11-27T14:38:15-08:00",
+    "body": "EU inference API for open models, private by default",
+    "score": 0.4,
+    "ageHours": 45.3,
+    "hits": [
+      "api"
+    ],
+    "draft": {
+      "why": "EU-based founders building on AI infrastructure are a real B2B audience with budget, and launch threads get founder traffic.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch. When a developer lands on the page for the first time, what's the fastest way they can see that 'private by default' actually holds up, like a data handling doc or a benchmark, before they sign up?",
+        "Congrats on the launch! Curious who you're aiming at first: teams already locked into a US provider who need EU compliance, or privacy-first builders starting fresh? Feels like 'EU inference' and 'private by default' are two different buyers, and I'm wondering which one you're leading with."
+      ]
+    }
+  }
+]
