@@ -1,0 +1,114 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1339303",
+    "platform": "producthunt",
+    "title": "Next Gen Zaps by Zapier",
+    "author": "Joe Stych",
+    "url": "https://www.producthunt.com/products/zapier",
+    "updated": "2026-12-01T14:42:58-08:00",
+    "body": "Your agent builds the workflow. Zapier keeps it running.",
+    "score": 2.5,
+    "ageHours": 11.4,
+    "hits": [
+      "workflow",
+      "api"
+    ],
+    "draft": {
+      "why": "Big-name launch with a huge founder and indie hacker audience watching, so a sharp comment gets visibility even if Zapier itself isn't a client.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious about the first-time experience: when someone's agent builds a workflow, what do they see if it breaks at 2am? That moment seems like where trust in this gets made or lost.",
+        "Interesting framing bet here, positioning Zapier as the reliable runtime under agent-built chaos rather than the builder itself. Is the bet that non-technical ops folks adopt agents first, or that devs bring Zapier along as the boring-stable layer?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1339043",
+    "platform": "producthunt",
+    "title": "Singularity",
+    "author": "Sudarshan Baskar",
+    "url": "https://www.producthunt.com/products/hawky-3",
+    "updated": "2026-12-01T10:07:10-08:00",
+    "body": "Paid Marketing Agentified",
+    "score": 1.6,
+    "ageHours": 16,
+    "hits": [
+      "marketing"
+    ],
+    "draft": {
+      "why": "PH launch in the B2B marketing tool space; founders watching launch threads often have landing page and positioning needs, and 'agentified' tagline suggests messaging clarity issues.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious who you had in mind first: is this for founders running their own paid ads, or for agencies managing spend for clients? That answer changes a lot about how I'd expect the first session to go.",
+        "Quick positioning question: 'agentified' tells me how it works, but not what outcome I get. Have you tested leading with the result instead, like 'paid campaigns that run and optimize themselves'? Curious which framing has clicked better with early users."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1338878",
+    "platform": "producthunt",
+    "title": "Phanera",
+    "author": "Saffan Firdaus",
+    "url": "https://www.producthunt.com/products/phanera",
+    "updated": "2026-12-01T08:29:29-08:00",
+    "body": "Open-source AI personas that usability test your website",
+    "score": 1.5,
+    "ageHours": 17.6,
+    "hits": [
+      "your website"
+    ],
+    "draft": {
+      "why": "AI-driven usability testing is directly adjacent to Ryan's design work, and a PH launch thread puts him in front of founders actively thinking about UX.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch. Curious who you see as the first user here: designers validating their own work, or founders without a designer who want a second set of eyes? The answer probably changes your onboarding a lot.",
+        "Launching something in this space, I've wondered whether the positioning works better as 'replace moderated testing' or as 'quick gut-check before you spend on real users.' Which one are you leaning into, and how are early users responding?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1339275",
+    "platform": "producthunt",
+    "title": "AssemblyAI now on SageMaker",
+    "author": "Harnoor Singh",
+    "url": "https://www.producthunt.com/products/assemblyai",
+    "updated": "2026-12-01T13:50:21-08:00",
+    "body": "Real-time Speech-to-Text for voice agents, inside your VPC",
+    "score": 1.2,
+    "ageHours": 12.2,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "B2B developer tool launching on PH; makers may be technical but a good relationship here could lead to landing page or docs UX work.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! The VPC angle is clearly the hook for enterprise buyers. Curious who you picture as the first user to try this: the ML engineer already on SageMaker, or the voice agent builder who has never touched AWS? That answer changes a lot about how the first-run experience should feel.",
+        "Congrats on the launch! Quick hypothesis, correct me if I'm off: is this mainly a compliance play, i.e. for teams in health or finance who already wanted AssemblyAI but couldn't send audio outside their VPC? If so, leading with that pain rather than the tech might land harder on the homepage."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1339155",
+    "platform": "producthunt",
+    "title": "Squire",
+    "author": "alexwang",
+    "url": "https://www.producthunt.com/products/squire-7",
+    "updated": "2026-12-01T11:40:40-08:00",
+    "body": "Run a 24/7 company of AI agents in the cloud",
+    "score": 2.8,
+    "ageHours": 14.4,
+    "hits": [
+      "agents",
+      "company"
+    ],
+    "draft": {
+      "why": "PH launch with founder visibility, but crowded AI-agent category and unclear B2B budget signal.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch! Who's the first user you built Squire for, a solo founder replacing ops work, or a team adding agents alongside people? Curious what the first hour of setup looks like for each.",
+        "Happy launch day! Honest question on positioning: 'company of AI agents' is a bold frame, do you find it lands better with non-technical founders who want outcomes, or technical users who want to configure the agents themselves?"
+      ]
+    }
+  }
+]
