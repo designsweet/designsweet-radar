@@ -1,0 +1,114 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1340965",
+    "platform": "producthunt",
+    "title": "ArcDemo",
+    "author": "Abel Ayalew",
+    "url": "https://www.producthunt.com/products/arcdemo",
+    "updated": "2026-12-02T15:39:29-08:00",
+    "body": "Turn your product into an interactive demo for customers",
+    "score": 3.2,
+    "ageHours": 14.8,
+    "hits": [
+      "customers",
+      "customer"
+    ],
+    "draft": {
+      "why": "Interactive demo tools sell to B2B SaaS teams, exactly Ryan's client base, and PH launch threads put him in front of many founders.",
+      "potential": 7,
+      "options": [
+        "Congrats on the launch! Quick question on who this is for: is the sweet spot a sales team running live calls, or marketing embedding the demo on the homepage for self-serve visitors? The onboarding for those two users feels really different.",
+        "Happy launch day! I'm curious about the first-time experience: how fast can someone go from signing up to having a demo live? My guess is the tools that win here are the ones where the first shareable link takes minutes, not an afternoon of configuration. Is that the bet you're making?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1341142",
+    "platform": "producthunt",
+    "title": "Aera",
+    "author": "Andrew Rivers",
+    "url": "https://www.producthunt.com/products/aera-browser",
+    "updated": "2026-12-02T19:48:26-08:00",
+    "body": "A team of agents, built for you, that get real work done",
+    "score": 3,
+    "ageHours": 10.6,
+    "hits": [
+      "agents",
+      "team"
+    ],
+    "draft": {
+      "why": "AI agent teams are a crowded PH category, so a sharp question about differentiation could spark a visible thread with a funded founder.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious who you picture as the first user here: is this for founders delegating ops work, or teams replacing a specific role? That answer shapes a lot of how I'd expect the first-run experience to feel.",
+        "Launch day thought: 'team of agents' reads like a staffing pitch, which is a bold position. Are you selling this as a replacement for hiring, or as a tool one person drives? Those feel like two very different buyers and onboarding flows."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1340502",
+    "platform": "producthunt",
+    "title": "Dark Studio",
+    "author": "John Judeh",
+    "url": "https://www.producthunt.com/products/dark-studio",
+    "updated": "2026-12-02T08:13:38-08:00",
+    "body": "Turns AI agents into skilled video editors",
+    "score": 1,
+    "ageHours": 22.2,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "AI video editing tool could attract creator/prosumer users, some B2B potential if targeting teams, worth a friendly launch comment.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious who you're aiming at first: creators who already edit and want speed, or people with zero editing skills who just want a finished video? The onboarding for those two is really different.",
+        "Congrats on launching! My guess is the positioning question is whether you're selling 'an editor that works for you' or 'a teammate you direct,' and those attract pretty different buyers. Which framing has resonated most with early users?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1339431",
+    "platform": "producthunt",
+    "title": "Backdrop",
+    "author": "Garry Tan",
+    "url": "https://www.producthunt.com/products/backdrop",
+    "updated": "2026-12-01T18:01:16-08:00",
+    "body": "Create AI coworkers for any workflow",
+    "score": 1,
+    "ageHours": 36.4,
+    "hits": [
+      "workflow"
+    ],
+    "draft": {
+      "why": "AI agent tools are crowded on PH, but the founder may need onboarding and positioning design help if the launch gets traction.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! What does the first five minutes look like for a new user: do they pick from templates, or do they have to describe a workflow from scratch? That's usually the moment these tools win or lose people.",
+        "Curious who you're picturing as the first real user here. 'Any workflow' is a wide net, and in my experience teams adopt faster when the landing page shows one job done end to end, like triaging support tickets or qualifying inbound leads. Is there a vertical you're quietly optimizing for?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1339822",
+    "platform": "producthunt",
+    "title": "Orbit",
+    "author": "Naveen Garhwal",
+    "url": "https://www.producthunt.com/products/orbit-413",
+    "updated": "2026-12-02T00:12:25-08:00",
+    "body": "A cloud drive that streams files, for you and your AI agents",
+    "score": 0.9,
+    "ageHours": 30.2,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Founder launching a dev-adjacent SaaS-adjacent product on PH; if it targets teams, there could be landing page and onboarding work, but the consumer-ish angle makes fit uncertain.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious about the first-run experience: when someone connects their files, what does an AI agent actually see, a file picker, an API, or something more like shared context?",
+        "Happy launch day! Honest question on positioning: are you selling this to individuals who want a personal drive that AI can read, or to teams building agents that need shared file access? Those feel like two pretty different products and the homepage probably has to pick one."
+      ]
+    }
+  }
+]
