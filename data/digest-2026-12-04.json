@@ -1,0 +1,114 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1339896",
+    "platform": "producthunt",
+    "title": "Invio Xero MCP Connector",
+    "author": "Andrew Mungall",
+    "url": "https://www.producthunt.com/products/invio-xero-mcp-connector",
+    "updated": "2026-12-02T01:08:29-08:00",
+    "body": "Xero MCP Connector for Multi-Entity Businesses",
+    "score": 0.6,
+    "ageHours": 59.2,
+    "hits": [
+      "business"
+    ],
+    "draft": {
+      "why": "B2B SaaS tool for accounting integrations; founder likely has budget and future design needs, and PH comments are visible to other SaaS founders.",
+      "potential": 6,
+      "options": [
+        "Congrats on the launch! Quick question: who's the first user you picture setting this up, the founder of a multi-entity business or their bookkeeper? That first-time setup flow will need to speak to very different skill levels.",
+        "Happy launch day! Curious about the positioning: are you framing this as an accountant tool that happens to use MCP, or as an AI-native finance tool that happens to plug into Xero? My guess is the second one is the bigger story, but the naming reads like the first."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1341873",
+    "platform": "producthunt",
+    "title": "Thren",
+    "author": "Ranveer",
+    "url": "https://www.producthunt.com/products/thren",
+    "updated": "2026-12-03T05:26:14-08:00",
+    "body": "AI agents that reason over your team's real knowledge",
+    "score": 2,
+    "ageHours": 30.9,
+    "hits": [
+      "agents",
+      "team"
+    ],
+    "draft": {
+      "why": "AI knowledge tools are a crowded launch category, so a sharp question about onboarding or positioning could stand out and the founder likely has budget for design help if the product is B2B.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious what the first-time experience looks like: does a new team see value before they've connected all their docs, or is there a setup wall to get through first?",
+        "Happy launch day! Genuinely wondering how you're positioning this against the 'just ask Notion/Slack AI' reaction, since most teams already have knowledge sitting in tools with built-in AI now. Is the wedge depth of reasoning, or being tool-agnostic?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1340597",
+    "platform": "producthunt",
+    "title": "Google Search Console AI Insights",
+    "author": "Kate Ramakaieva",
+    "url": "https://www.producthunt.com/products/google",
+    "updated": "2026-12-02T09:19:13-08:00",
+    "body": "Track your website's visibility in Google AI Search",
+    "score": 0.6,
+    "ageHours": 51,
+    "hits": [
+      "your website"
+    ],
+    "draft": {
+      "why": "PH launch in the hot AI search visibility space, likely from a SaaS founder who could need landing page or onboarding design help as they grow.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious who this is built for first: SEO agencies tracking many client sites, or in-house teams watching one domain? That choice usually changes what the first dashboard someone sees should be.",
+        "Nice timing on this, congrats! Quick positioning question: are you framing this as a replacement for traditional rank tracking or a complement to it? I suspect a lot of buyers will assume one of those, and whichever it is, making that explicit early could help conversions."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1342332",
+    "platform": "producthunt",
+    "title": "Trotta Mail",
+    "author": "Fela Akinse",
+    "url": "https://www.producthunt.com/products/trotta",
+    "updated": "2026-12-03T10:54:33-08:00",
+    "body": "Email for AI agents, screened before they read it",
+    "score": 1,
+    "ageHours": 25.4,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "AI agent tooling is a hot launch category on PH, and the founder is building a B2B product where positioning and onboarding design will matter fast.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch! Curious about the first-time experience: when someone connects Trotta to an agent, how do they decide what counts as 'screened' vs. safe to read? That trust moment feels like the whole product.",
+        "Happy launch day! Honest positioning question: are you aiming this at developers building agents, or at teams deploying them? The tagline reads dev-tool, but 'screened before they read it' sounds like a security pitch for IT buyers, and those are pretty different pages."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1342292",
+    "platform": "producthunt",
+    "title": "Capies",
+    "author": "Clint Villanueva",
+    "url": "https://www.producthunt.com/products/capies",
+    "updated": "2026-12-03T10:09:39-08:00",
+    "body": "Your desktop companion for a smoother workflow",
+    "score": 1.9,
+    "ageHours": 26.2,
+    "hits": [
+      "workflow",
+      "api"
+    ],
+    "draft": {
+      "why": "Launch-day comment on a vague productivity companion; low client potential but a warm presence costs nothing.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch! 'Smoother workflow' covers a lot of ground, so I'm curious: what's the first thing a new user does in Capies in the first five minutes? That moment usually decides whether a companion app sticks.",
+        "Happy launch day! Quick positioning question: is this aimed at people who already feel their workflow is broken (so you're competing with their current setup), or at folks adding a companion on top of tools they like? Those are pretty different pitches and I'd expect the homepage to read differently for each."
+      ]
+    }
+  }
+]
