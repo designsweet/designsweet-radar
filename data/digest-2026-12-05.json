@@ -1,0 +1,68 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1342541",
+    "platform": "producthunt",
+    "title": "arewepostquantum.com",
+    "author": "fmerian",
+    "url": "https://www.producthunt.com/products/polylane",
+    "updated": "2026-12-03T15:03:03-08:00",
+    "body": "Check if your website uses post-quantum TLS",
+    "score": 0.8,
+    "ageHours": 44.8,
+    "hits": [
+      "your website"
+    ],
+    "draft": {
+      "why": "Founder launching a niche security checker; founders of dev/security tools often need landing page and messaging help, and PH launch threads get decent visibility.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Quick question: who's the first user you pictured for this, a curious dev checking their own site, or a security/compliance person who needs to report on it? That changes a lot about what the results page should say.",
+        "Nice timing with all the PQC noise lately. My guess is most visitors will fail the check and immediately want to know \"okay, now what\"... does the tool point them toward next steps, or is it more of a pass/fail badge for now?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1342643",
+    "platform": "producthunt",
+    "title": "Writer Mode",
+    "author": "Ryzal Yusoff ",
+    "url": "https://www.producthunt.com/products/writer-mode",
+    "updated": "2026-12-03T18:05:02-08:00",
+    "body": "A calm, accessible workspace for writing, research & AI",
+    "score": 0.8,
+    "ageHours": 41.8,
+    "hits": [
+      "workspace"
+    ],
+    "draft": {
+      "why": "Launch-day comment on a PH product; consumer writing tool, so low client potential, but a sharp question can still spark a thread.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch! Curious who you built this for first: researchers and students, or writers doing client work? The 'calm and accessible' angle reads different to those two crowds.",
+        "Happy launch day! 'Calm workspace + AI' puts you in a crowded spot next to Notion and Craft. Is the bet that accessibility and focus win over feature depth? Would love to hear how you're positioning it."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1341502",
+    "platform": "producthunt",
+    "title": "Little Guard",
+    "author": "Nikita Konkin",
+    "url": "https://www.producthunt.com/products/little-guard",
+    "updated": "2026-12-03T01:03:58-08:00",
+    "body": "Leave agents running and lock it if someone touches your Mac",
+    "score": 0.5,
+    "ageHours": 58.8,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Launch-day comment on a small Mac utility; modest client potential but the founder likely has other product needs and PH founders browse comments.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch! Who's the main person you built this for: devs leaving long training or build jobs running, or people in shared offices? The answer changes a lot about how I'd frame the landing page.",
+        "Congrats on shipping! Curious how you're positioning it: is this a security tool or a 'don't kill my long-running agents' tool? My guess is the second story is stronger, since that's the actual pain people feel."
+      ]
+    }
+  }
+]
