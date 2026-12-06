@@ -1,0 +1,46 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1343080",
+    "platform": "producthunt",
+    "title": "PandaProbe",
+    "author": "Kate Ramakaieva",
+    "url": "https://www.producthunt.com/products/pandaprobe",
+    "updated": "2026-12-04T01:02:33-08:00",
+    "body": "Help your agents make fewer mistakes.",
+    "score": 0.5,
+    "ageHours": 58.8,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "AI agent tooling is a hot B2B space; if PandaProbe gains traction the team likely has budget and will need landing page and onboarding design help, plus PH threads are read by many founders.",
+      "potential": 6,
+      "options": [
+        "Congrats on the launch! Quick question: who's the first user you built this for, the dev debugging a single agent or a team running agents in production? Curious how the first five minutes in the product differ for each.",
+        "Congrats on launching! Honest question on positioning: 'fewer mistakes' could read as observability, evals, or guardrails. Which one is the wedge, and how do you show a skeptical user that value before they've wired anything up?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1345312",
+    "platform": "producthunt",
+    "title": "Spyfolio",
+    "author": "Yash Panpaliya",
+    "url": "https://www.producthunt.com/products/spyfolio",
+    "updated": "2026-12-05T13:10:38-08:00",
+    "body": "SaaS competitor analysis with 48-hour email updates",
+    "score": 2.1,
+    "ageHours": 22.7,
+    "hits": [
+      "saas"
+    ],
+    "draft": {
+      "why": "B2B SaaS founder launching a competitive intelligence tool on PH; active launch-day threads put Ryan in front of many SaaS founders, and this founder clearly ships product and may need design help.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Quick question on the 48-hour cadence: what made you land on email digests over a live dashboard? I'm curious whether users asked for fewer check-ins or if that's just where competitors' data actually changes.",
+        "Happy launch day! Positioning question: are you aiming this at solo founders tracking a handful of rivals, or at marketing teams who'd compare this against something like Klue or Crayon? Feels like the lightweight angle could be a real differentiator if you lean into it."
+      ]
+    }
+  }
+]
