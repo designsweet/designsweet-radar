@@ -1,0 +1,113 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1346292",
+    "platform": "producthunt",
+    "title": "FirstRun",
+    "author": "Milad Safarzadeh",
+    "url": "https://www.producthunt.com/products/firstrun",
+    "updated": "2026-12-06T08:56:06-08:00",
+    "body": "Free AI onboarding audits on your own Claude plan",
+    "score": 1.7,
+    "ageHours": 32.3,
+    "hits": [
+      "onboarding"
+    ],
+    "draft": {
+      "why": "Onboarding audits for SaaS is squarely in Ryan's territory, and PH launch threads are read by exactly the founders he works with.",
+      "potential": 7,
+      "options": [
+        "Congrats on the launch! Curious what a first-time user actually sees: do they paste a signup link and get a teardown, or does it walk the flow itself? That first run feels like the make-or-break moment for a tool like this.",
+        "Nice angle using people's own Claude plan. Quick positioning question: are you targeting founders who want to DIY-fix their onboarding, or teams who'd hand the audit to a designer? The messaging for those two crowds is pretty different."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1345959",
+    "platform": "producthunt",
+    "title": "Morrow - Company Brain / Company OS",
+    "author": "Volkan Çetin",
+    "url": "https://www.producthunt.com/products/morrow-5",
+    "updated": "2026-12-06T04:03:26-08:00",
+    "body": "One brain for your company's people and AI agents",
+    "score": 1.7,
+    "ageHours": 37.1,
+    "hits": [
+      "agents",
+      "company"
+    ],
+    "draft": {
+      "why": "B2B SaaS launch in the hot 'company knowledge + AI agents' space; founder likely needs positioning and onboarding design help soon, and PH threads are full of founders.",
+      "potential": 6,
+      "options": [
+        "Congrats on the launch. Quick question: when a new company signs up, what's the first thing they connect or dump into Morrow so it actually feels like a 'brain' in week one? That first-time moment usually decides retention for tools like this.",
+        "Curious how you're positioning this: is Morrow replacing the internal wiki (Notion, Confluence) or sitting on top of it? 'Company OS' is a big claim, and I wonder if anchoring to one clear enemy would land harder on launch day."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1346293",
+    "platform": "producthunt",
+    "title": "OpenBase by Afterfault",
+    "author": "Yashas Gunderia",
+    "url": "https://www.producthunt.com/products/openbase-by-afterfault",
+    "updated": "2026-12-06T08:56:30-08:00",
+    "body": "Browser infrastructure for AI agents",
+    "score": 0.8,
+    "ageHours": 32.3,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "AI agent infrastructure is a hot category with funded buyers; a sharp launch-day comment can get noticed by the founders and other dev-tool builders watching the thread.",
+      "potential": 6,
+      "options": [
+        "Congrats on the launch! Curious who you're building for first: teams already running agents in production who need reliability, or developers just starting to prototype? That answer usually shapes the whole first-time experience.",
+        "Happy launch day! Reading the tagline, I'd guess you're positioning against the big cloud browser players on developer experience rather than raw scale. Is that the bet, and if so, what's the one workflow you want to feel 10x smoother?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1346519",
+    "platform": "producthunt",
+    "title": "Opaline",
+    "author": "evren",
+    "url": "https://www.producthunt.com/products/rudel",
+    "updated": "2026-12-06T12:27:39-08:00",
+    "body": "Local analytics for Claude Code, Codex and Antigravity",
+    "score": 1.2,
+    "ageHours": 28.7,
+    "hits": [
+      "analytics"
+    ],
+    "draft": {
+      "why": "Dev-tool launch on PH with founder audience; a sharp question can start a conversation with builders who may need design help later.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch! Curious who you see as the core user here: solo devs tracking their own usage, or team leads trying to understand spend across a team? The answer changes a lot about what the first dashboard should show.",
+        "Nice to see local-first analytics for these tools. My hypothesis is you're positioning this as a privacy-conscious alternative to sending usage data to a third party. Is that the main wedge, or is it more about cost visibility?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1346975",
+    "platform": "producthunt",
+    "title": "HippO",
+    "author": "Adhwaith A S",
+    "url": "https://www.producthunt.com/products/hippo-3",
+    "updated": "2026-12-06T22:03:43-08:00",
+    "body": "Your workstation's AI coding agents, in your pocket",
+    "score": 1.1,
+    "ageHours": 19.1,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Launch-day visibility for a dev tool; the maker isn't an obvious B2B SaaS client, but founder readers on PH sometimes convert.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch! Curious who you built this for first: solo devs who want to kick off agents from the couch, or teams where someone needs to approve/monitor runs away from their desk?",
+        "Happy launch day! My guess is the hardest part of positioning here is that 'coding agents in your pocket' sounds like a convenience, when the real hook might be peace of mind (never missing a blocked agent). Is that the angle you're leaning into?"
+      ]
+    }
+  }
+]
