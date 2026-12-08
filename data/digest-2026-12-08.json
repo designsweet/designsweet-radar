@@ -1,112 +1,113 @@
 [
   {
-    "id": "tag:www.producthunt.com,2005:Post/1346292",
+    "id": "tag:www.producthunt.com,2005:Post/1349157",
     "platform": "producthunt",
-    "title": "FirstRun",
-    "author": "Milad Safarzadeh",
-    "url": "https://www.producthunt.com/products/firstrun",
-    "updated": "2026-12-06T08:56:06-08:00",
-    "body": "Free AI onboarding audits on your own Claude plan",
-    "score": 1.7,
-    "ageHours": 32.3,
-    "hits": [
-      "onboarding"
-    ],
-    "draft": {
-      "why": "Onboarding audits for SaaS is squarely in Ryan's territory, and PH launch threads are read by exactly the founders he works with.",
-      "potential": 7,
-      "options": [
-        "Congrats on the launch! Curious what a first-time user actually sees: do they paste a signup link and get a teardown, or does it walk the flow itself? That first run feels like the make-or-break moment for a tool like this.",
-        "Nice angle using people's own Claude plan. Quick positioning question: are you targeting founders who want to DIY-fix their onboarding, or teams who'd hand the audit to a designer? The messaging for those two crowds is pretty different."
-      ]
-    }
-  },
-  {
-    "id": "tag:www.producthunt.com,2005:Post/1345959",
-    "platform": "producthunt",
-    "title": "Morrow - Company Brain / Company OS",
-    "author": "Volkan Çetin",
-    "url": "https://www.producthunt.com/products/morrow-5",
-    "updated": "2026-12-06T04:03:26-08:00",
-    "body": "One brain for your company's people and AI agents",
-    "score": 1.7,
-    "ageHours": 37.1,
-    "hits": [
-      "agents",
-      "company"
-    ],
-    "draft": {
-      "why": "B2B SaaS launch in the hot 'company knowledge + AI agents' space; founder likely needs positioning and onboarding design help soon, and PH threads are full of founders.",
-      "potential": 6,
-      "options": [
-        "Congrats on the launch. Quick question: when a new company signs up, what's the first thing they connect or dump into Morrow so it actually feels like a 'brain' in week one? That first-time moment usually decides retention for tools like this.",
-        "Curious how you're positioning this: is Morrow replacing the internal wiki (Notion, Confluence) or sitting on top of it? 'Company OS' is a big claim, and I wonder if anchoring to one clear enemy would land harder on launch day."
-      ]
-    }
-  },
-  {
-    "id": "tag:www.producthunt.com,2005:Post/1346293",
-    "platform": "producthunt",
-    "title": "OpenBase by Afterfault",
-    "author": "Yashas Gunderia",
-    "url": "https://www.producthunt.com/products/openbase-by-afterfault",
-    "updated": "2026-12-06T08:56:30-08:00",
-    "body": "Browser infrastructure for AI agents",
-    "score": 0.8,
-    "ageHours": 32.3,
-    "hits": [
-      "agents"
-    ],
-    "draft": {
-      "why": "AI agent infrastructure is a hot category with funded buyers; a sharp launch-day comment can get noticed by the founders and other dev-tool builders watching the thread.",
-      "potential": 6,
-      "options": [
-        "Congrats on the launch! Curious who you're building for first: teams already running agents in production who need reliability, or developers just starting to prototype? That answer usually shapes the whole first-time experience.",
-        "Happy launch day! Reading the tagline, I'd guess you're positioning against the big cloud browser players on developer experience rather than raw scale. Is that the bet, and if so, what's the one workflow you want to feel 10x smoother?"
-      ]
-    }
-  },
-  {
-    "id": "tag:www.producthunt.com,2005:Post/1346519",
-    "platform": "producthunt",
-    "title": "Opaline",
-    "author": "evren",
-    "url": "https://www.producthunt.com/products/rudel",
-    "updated": "2026-12-06T12:27:39-08:00",
-    "body": "Local analytics for Claude Code, Codex and Antigravity",
-    "score": 1.2,
-    "ageHours": 28.7,
-    "hits": [
-      "analytics"
-    ],
-    "draft": {
-      "why": "Dev-tool launch on PH with founder audience; a sharp question can start a conversation with builders who may need design help later.",
-      "potential": 4,
-      "options": [
-        "Congrats on the launch! Curious who you see as the core user here: solo devs tracking their own usage, or team leads trying to understand spend across a team? The answer changes a lot about what the first dashboard should show.",
-        "Nice to see local-first analytics for these tools. My hypothesis is you're positioning this as a privacy-conscious alternative to sending usage data to a third party. Is that the main wedge, or is it more about cost visibility?"
-      ]
-    }
-  },
-  {
-    "id": "tag:www.producthunt.com,2005:Post/1346975",
-    "platform": "producthunt",
-    "title": "HippO",
-    "author": "Adhwaith A S",
-    "url": "https://www.producthunt.com/products/hippo-3",
-    "updated": "2026-12-06T22:03:43-08:00",
-    "body": "Your workstation's AI coding agents, in your pocket",
+    "title": "Exaflop by Luminal",
+    "author": "Jake Stevens",
+    "url": "https://www.producthunt.com/products/exaflop-by-luminal",
+    "updated": "2026-12-07T20:56:14-08:00",
+    "body": "Launch a swarm of coding agents that check their work.",
     "score": 1.1,
-    "ageHours": 19.1,
+    "ageHours": 18.1,
     "hits": [
       "agents"
     ],
     "draft": {
-      "why": "Launch-day visibility for a dev tool; the maker isn't an obvious B2B SaaS client, but founder readers on PH sometimes convert.",
-      "potential": 4,
+      "why": "Dev tool launch targeting engineering teams, founders likely have budget and visible threads attract SaaS builders.",
+      "potential": 6,
       "options": [
-        "Congrats on the launch! Curious who you built this for first: solo devs who want to kick off agents from the couch, or teams where someone needs to approve/monitor runs away from their desk?",
-        "Happy launch day! My guess is the hardest part of positioning here is that 'coding agents in your pocket' sounds like a convenience, when the real hook might be peace of mind (never missing a blocked agent). Is that the angle you're leaning into?"
+        "Congrats on the launch! Curious who you're aiming at first: solo devs running agents overnight, or teams that need auditability on what the swarm shipped? The onboarding for those two feels very different.",
+        "Happy launch day! My read is the real hook here isn't the swarm, it's the 'check their work' part, since trust is the main thing stopping teams from going all-in on agents. Are you positioning it as a verification layer first, or as an orchestration tool that happens to verify?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1348857",
+    "platform": "producthunt",
+    "title": "Reflex Workflows",
+    "author": "Nikhil Rao",
+    "url": "https://www.producthunt.com/products/reflex-5",
+    "updated": "2026-12-07T16:01:36-08:00",
+    "body": "Build AI workflows into the software that runs your business",
+    "score": 2.7,
+    "ageHours": 23,
+    "hits": [
+      "workflow",
+      "business"
+    ],
+    "draft": {
+      "why": "PH launch for an AI workflow tool aimed at businesses; founder and early commenters could include B2B SaaS operators who need onboarding and landing page help.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious who you see as the first user inside a company: the ops person who owns the process, or the engineer who wires it in? That answer changes a lot about how the first-run experience should feel.",
+        "Big congrats! Honest question on positioning: the tagline says 'the software that runs your business,' which reads horizontal. Do you have a wedge use case in mind, like support triage or invoice processing? I'd expect one concrete workflow to convert way better than the broad pitch."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1347937",
+    "platform": "producthunt",
+    "title": "Postatron",
+    "author": "Henry Wallis",
+    "url": "https://www.producthunt.com/products/postatron",
+    "updated": "2026-12-07T06:50:55-08:00",
+    "body": "Let your AI agent run your social media on 8 platforms",
+    "score": 1.9,
+    "ageHours": 32.2,
+    "hits": [
+      "platform",
+      "forms"
+    ],
+    "draft": {
+      "why": "AI social media automation could be B2B SaaS-adjacent; founders launching on PH sometimes need design help and other SaaS founders read the comments.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious who you built this for first: solo founders who hate posting, or small marketing teams? The first-time experience for connecting 8 platforms sounds like a big lift, so I'd love to know how you handle onboarding.",
+        "Congrats on shipping! My read is this lands differently for agencies managing many client accounts versus one founder running their own brand. Are you positioning Postatron for one of those over the other, or trying to serve both from day one?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1349009",
+    "platform": "producthunt",
+    "title": "Signal",
+    "author": "Laura Blagys",
+    "url": "https://www.producthunt.com/products/vouch-4",
+    "updated": "2026-12-07T18:34:51-08:00",
+    "body": "Turn one customer interview into a full case study campaign",
+    "score": 1.4,
+    "ageHours": 20.5,
+    "hits": [
+      "customer"
+    ],
+    "draft": {
+      "why": "B2B SaaS founders on PH care about case studies and content marketing, so a visible launch thread here could attract founder readers who need design help.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Quick question on who it's for: is the target user a founder doing their own marketing, or a content marketer at a bigger company? The workflow for turning one interview into a whole campaign probably looks pretty different for each.",
+        "Congrats on launching! Curious how you handle the trust piece, since case studies live or die on the customer's voice sounding real. Does the output keep quotes verbatim from the transcript, or does it rewrite them, and how do customers feel about approving that?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1348292",
+    "platform": "producthunt",
+    "title": "Aux Browser",
+    "author": "Robert Courson",
+    "url": "https://www.producthunt.com/products/aux-browser",
+    "updated": "2026-12-07T09:42:50-08:00",
+    "body": "The browser built for you and your agents",
+    "score": 0.9,
+    "ageHours": 29.3,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Launch-day visibility is decent but it's a consumer AI browser, not a B2B SaaS founder with a design budget; low client potential, modest goodwill value.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch! Quick question: when someone opens Aux for the first time, what's the first moment where the agents actually show up and do something? That first-run experience usually makes or breaks products like this.",
+        "Curious about the positioning here: are you aiming at people who already run agents daily, or at regular browser users who don't know they need one yet? The tagline reads like both, and those are pretty different onboarding problems."
       ]
     }
   }
