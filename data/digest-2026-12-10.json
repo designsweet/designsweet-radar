@@ -1,0 +1,90 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1347589",
+    "platform": "producthunt",
+    "title": "StatsRaven",
+    "author": "Umut Gökbayrak",
+    "url": "https://www.producthunt.com/products/statsraven",
+    "updated": "2026-12-07T04:08:41-08:00",
+    "body": "Self-hosted analytics you can talk to",
+    "score": 0.6,
+    "ageHours": 62.1,
+    "hits": [
+      "analytics"
+    ],
+    "draft": {
+      "why": "Self-hosted analytics for SaaS is a B2B founder audience, and PH launch threads get visibility with exactly the buyers Ryan wants.",
+      "potential": 6,
+      "options": [
+        "Congrats on the launch! Who's the ideal first user here, a solo founder replacing Plausible, or a bigger team with data-privacy requirements? Curious how the chat part holds up when someone asks a messy question like 'why did signups dip last week.'",
+        "Interesting angle, putting a conversational layer on self-hosted analytics. Are you positioning this against Plausible/Umami with a chat feature on top, or as a lighter alternative to a full BI setup like Metabase? The answer probably changes who converts on the landing page."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1348485",
+    "platform": "producthunt",
+    "title": "GrowDesk",
+    "author": "Brennen Hodge",
+    "url": "https://www.producthunt.com/products/growdesk",
+    "updated": "2026-12-07T11:11:36-08:00",
+    "body": "See what ChatGPT says about your business, then fix it",
+    "score": 0.6,
+    "ageHours": 55,
+    "hits": [
+      "business"
+    ],
+    "draft": {
+      "why": "AI search visibility is a hot space and the founder likely needs design help for onboarding and dashboards if it gains traction.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious who you had in mind first: is this for a small business owner checking their own brand, or for agencies tracking a bunch of clients at once? That choice changes the whole onboarding flow.",
+        "Happy launch day! My guess is the tricky part isn't showing what ChatGPT says, it's getting a non-technical owner to act on it. Are you positioning this as a monitoring tool or more of a fix-it checklist with steps?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1350899",
+    "platform": "producthunt",
+    "title": "Solid",
+    "author": "Zac Zuo",
+    "url": "https://www.producthunt.com/products/solid-3",
+    "updated": "2026-12-08T12:24:48-08:00",
+    "body": "Autonomymaxxing your business.",
+    "score": 1.2,
+    "ageHours": 29.8,
+    "hits": [
+      "business"
+    ],
+    "draft": {
+      "why": "Launch-day visibility on PH; tagline is vague enough that a sharp question could draw out the founder on who it's for, but no signal yet it's B2B SaaS with budget.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch. Honest question: when someone lands on the page, what's the first concrete task they can hand off in the first five minutes? 'Autonomymaxxing' is catchy but I can't tell yet what I'd actually delegate.",
+        "Happy launch day. Curious who you're aiming at first: solo founders drowning in ops, or teams at small companies? The tagline reads broad, and picking one of those audiences on the landing page would probably double your signups. Which is it?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1350659",
+    "platform": "producthunt",
+    "title": "Termi",
+    "author": "Leonardo Lemos",
+    "url": "https://www.producthunt.com/products/termi-3",
+    "updated": "2026-12-08T09:51:12-08:00",
+    "body": "A macOS terminal for coding agents",
+    "score": 0.8,
+    "ageHours": 32.4,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Dev-tool launch in the hot coding-agent space; maker could be a future design client or refer one, but consumer-ish dev tools have limited budget fit.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch! Curious about the first-run experience: does Termi detect the agent someone already uses (Claude Code, etc.) and configure itself, or is setup manual? That first five minutes tends to decide whether devs stick with a new terminal.",
+        "Nice launch. Genuinely wondering how you're positioning this: is Termi for devs already living in coding agents who want a better shell, or for people just getting started with them? The messaging on the page could lean either way, and I'd guess one of those converts much better."
+      ]
+    }
+  }
+]
