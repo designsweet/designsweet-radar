@@ -1,0 +1,112 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1352275",
+    "platform": "producthunt",
+    "title": "Laminary",
+    "author": "Idan Caspi",
+    "url": "https://www.producthunt.com/products/laminary",
+    "updated": "2026-12-09T06:08:48-08:00",
+    "body": "Each team's AI sees pending, in progress, and complete code",
+    "score": 0.9,
+    "ageHours": 39.1,
+    "hits": [
+      "team"
+    ],
+    "draft": {
+      "why": "AI coding tool for teams launching on PH; founders here often become design clients and the thread reaches many SaaS builders, though nothing visible yet signals a concrete design need.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious about the first-time experience: when a team connects Laminary, what's the moment they first see value, the first status board, or does it take a few days of data before it gets useful?",
+        "Congrats on launching! Reading the tagline, is the pitch aimed at engineering managers who want visibility without status meetings, or at the AI agents themselves coordinating with each other? Those feel like two pretty different products to position."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1352652",
+    "platform": "producthunt",
+    "title": "Gemini Minis",
+    "author": "Ankit Sharma",
+    "url": "https://www.producthunt.com/products/g-suite-2",
+    "updated": "2026-12-09T09:41:08-08:00",
+    "body": "An agent model built for privacy and teamwork",
+    "score": 1,
+    "ageHours": 35.5,
+    "hits": [
+      "team"
+    ],
+    "draft": {
+      "why": "New product launch with a collaboration/privacy angle; the founder is active on launch day and other builders read these threads, though the AI model space is crowded with consumer-facing projects.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch! Curious who you had in mind when you built this: is the teamwork angle aimed at small dev teams, or are you going after bigger orgs that can't send data to cloud models? The answer changes a lot about how I'd expect the first-run experience to work.",
+        "Happy launch day! Reading the tagline, my guess is your wedge is teams in regulated industries who want agent workflows without data leaving their stack. Am I close, or is the privacy pitch more for individual users who distrust the big providers?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1352983",
+    "platform": "producthunt",
+    "title": "camelRun by camelAI",
+    "author": "illiana reed",
+    "url": "https://www.producthunt.com/products/camelai",
+    "updated": "2026-12-09T13:47:37-08:00",
+    "body": "Spin up reliable AI agents fast. Any model. $0 when idle.",
+    "score": 0.8,
+    "ageHours": 31.4,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Launch-day comment on a dev infrastructure product; the team may have budget but this is infra, not a design-problem thread, so client odds are modest.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch. The $0 when idle angle is the most interesting part to me, since cost anxiety is what stops a lot of people from even trying agent setups. Curious who you see as the first user: a solo dev prototyping, or a team moving an existing agent into production?",
+        "Happy launch day. Reading the tagline, I wonder if positioning around idle cost actually undersells it for teams, where reliability is the real buying trigger and cost is second. Have you tested which message lands better in the first ten seconds of the page?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1352505",
+    "platform": "producthunt",
+    "title": "SendMQ",
+    "author": "Lelianto Eko Pradana",
+    "url": "https://www.producthunt.com/products/sendmq",
+    "updated": "2026-12-09T08:10:05-08:00",
+    "body": "One API for background jobs and webhooks",
+    "score": 0.5,
+    "ageHours": 37.1,
+    "hits": [
+      "api"
+    ],
+    "draft": {
+      "why": "Dev-tool launch targeting SaaS founders, an audience overlap with Ryan's clients, though the product itself is not a design client.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch! Curious who you see adopting this first: solo devs replacing a homegrown queue, or small teams outgrowing something like Sidekiq? The answer probably shapes which features you lead with on the homepage.",
+        "Happy launch day! Quick positioning question: are you framing SendMQ as a simpler alternative to running your own queue infra, or as a step up from basic webhook tools? Those feel like two pretty different buyers to me."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1351273",
+    "platform": "producthunt",
+    "title": "Global Weather Data",
+    "author": "薛志远",
+    "url": "https://www.producthunt.com/products/global-weather-data",
+    "updated": "2026-12-08T19:25:00-08:00",
+    "body": "precise weather data anytime via API or download buttons",
+    "score": 0.3,
+    "ageHours": 49.8,
+    "hits": [
+      "api"
+    ],
+    "draft": {
+      "why": "PH launch day visibility, but a weather data API is a commodity space and there's little signal the maker has budget for design work.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch! Curious who you're aiming this at first: developers building weather into their own apps, or analysts who just want the CSV download without touching code?",
+        "Happy launch day! With OpenWeather and a few others already out there, are you positioning on data accuracy, pricing, or ease of integration? That answer probably matters more than anything on the landing page right now."
+      ]
+    }
+  }
+]
