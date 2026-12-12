@@ -1,0 +1,91 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1354573",
+    "platform": "producthunt",
+    "title": "Behavly",
+    "author": "Ardit Karavidaj",
+    "url": "https://www.producthunt.com/products/behavly-2",
+    "updated": "2026-12-10T09:40:36-08:00",
+    "body": "Agentic Analytics and Lifecycle Email for SaaS",
+    "score": 2.5,
+    "ageHours": 35.4,
+    "hits": [
+      "saas",
+      "analytics"
+    ],
+    "draft": {
+      "why": "B2B SaaS tool with budget; launch-day threads are read by other SaaS founders and the maker may need landing page/onboarding help later.",
+      "potential": 6,
+      "options": [
+        "Congrats on the launch, Behavly looks like it tackles a real gap. Curious who you built the first version for: PLG teams who already have product analytics, or founders setting up their first lifecycle emails from scratch?",
+        "Congrats on launching! My hypothesis is the tricky part is convincing teams to drop their existing analytics or email tool, since most already have one half of this. Are you positioning Behavly as a replacement for one of those, or as the layer that finally connects them?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1354577",
+    "platform": "producthunt",
+    "title": "Clarify Signals",
+    "author": "Patrick Thompson",
+    "url": "https://www.producthunt.com/products/clarify-6",
+    "updated": "2026-12-10T09:42:18-08:00",
+    "body": "Buying signals, right in your CRM.",
+    "score": 1,
+    "ageHours": 35.4,
+    "hits": [
+      "crm"
+    ],
+    "draft": {
+      "why": "B2B SaaS tool aimed at sales teams, likely founder with budget, and PH launches mean visible founders who often need landing page work.",
+      "potential": 6,
+      "options": [
+        "Congrats on the launch! Curious who this is built for first: is it the AE wanting a nudge when a deal warms up, or the sales leader trying to score the whole pipeline? The answer changes a lot about how you pitch it on the homepage.",
+        "Happy launch day! One thought on positioning: 'signals in your CRM' reads like an enrichment tool, but if the real value is telling reps who to call this week, is that the sharper angle to lead with?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1354819",
+    "platform": "producthunt",
+    "title": "Brandfetch for ChatGPT",
+    "author": "Nicolas Grenié",
+    "url": "https://www.producthunt.com/products/brandfetch",
+    "updated": "2026-12-10T12:23:53-08:00",
+    "body": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT",
+    "score": 0.8,
+    "ageHours": 32.7,
+    "hits": [
+      "brand"
+    ],
+    "draft": {
+      "why": "Brandfetch has a real SaaS business and an MCP/AI angle is hot right now; launch threads get founder and maker eyeballs, and API products still need docs and onboarding design.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious who you see as the core user here: designers pulling assets into decks, or developers wiring brand data into AI workflows? The answer changes a lot about how the first-run experience should look inside ChatGPT.",
+        "Nice launch. My read is the real hook isn't fetching logos, it's that ChatGPT outputs suddenly look on-brand. Is that the positioning you're betting on, and if so, does the tagline sell the outcome enough?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1354719",
+    "platform": "producthunt",
+    "title": "Exa 3.1",
+    "author": "Rohan Chaubey",
+    "url": "https://www.producthunt.com/products/exa-ai",
+    "updated": "2026-12-10T11:13:47-08:00",
+    "body": "Faster search for AI agents, with a bigger structured index",
+    "score": 0.8,
+    "ageHours": 33.8,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Exa is a funded dev-tool company and PH launches give visibility, but it's an API product for developers rather than a B2B SaaS with an obvious landing page or onboarding design need Ryan could win.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch! Curious who you see as the core user for 3.1: teams building agents in production, or people still prototyping? The onboarding path for those two groups is pretty different.",
+        "Big upgrade from the sound of it. Is the bet here that 'structured index for agents' becomes its own category, or are you positioning Exa as the faster default against general search APIs?"
+      ]
+    }
+  }
+]
