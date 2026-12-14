@@ -1,0 +1,68 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1356712",
+    "platform": "producthunt",
+    "title": "DocsAlot Support Widget",
+    "author": "faizan khan",
+    "url": "https://www.producthunt.com/products/docsalot-2",
+    "updated": "2026-12-11T14:23:47-08:00",
+    "body": "AI support answers from your docs, right on your website",
+    "score": 0.6,
+    "ageHours": 52.8,
+    "hits": [
+      "your website"
+    ],
+    "draft": {
+      "why": "B2B SaaS support tool with a clear ICP; founders on PH launches often need landing page and onboarding design help, and support tools convert skeptics on trust.",
+      "potential": 7,
+      "options": [
+        "Congrats on the launch. Quick question: when a site visitor gets an AI answer that's wrong or half-right, what happens next? That fallback moment is usually where these widgets win or lose trust, so I'm curious how you handle the handoff to a human.",
+        "Nice launch. I'm guessing the wedge is small SaaS teams drowning in repeat tickets rather than enterprises with existing support stacks, is that right? Curious because the 'answers from your docs' angle lands differently for a 5-person team vs a big support org."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1356393",
+    "platform": "producthunt",
+    "title": "Aucert",
+    "author": "Nico Lumma",
+    "url": "https://www.producthunt.com/products/aucert",
+    "updated": "2026-12-11T09:21:37-08:00",
+    "body": "Expert AI agents that verify every mobile release",
+    "score": 0.5,
+    "ageHours": 57.8,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Founder launching a B2B dev tool on PH; sharp question about target user could open a conversation with a funded SaaS team.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch. Who's the primary user here, the QA lead or the PM signing off on a release? That answer shapes a lot about how the first run experience should feel.",
+        "Curious how you're positioning this: is Aucert replacing part of the QA workflow or sitting alongside it as a final check? I'd guess teams trust it faster if it's framed as the second one."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1357281",
+    "platform": "producthunt",
+    "title": "CabinCRM",
+    "author": "MELVIN GEORGE",
+    "url": "https://www.producthunt.com/products/cabincrm",
+    "updated": "2026-12-12T01:01:27-08:00",
+    "body": "A simple CRM that lives on your Mac. Pay once",
+    "score": 0.8,
+    "ageHours": 42.2,
+    "hits": [
+      "crm"
+    ],
+    "draft": {
+      "why": "Indie Mac app launch with a pay-once model; founder may need landing page and positioning help if it gains traction, though budget is likely small.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch. Curious who you built this for first: freelancers leaving Notion spreadsheets, or small sales teams that find HubSpot too heavy? The answer changes a lot about how the landing page should read.",
+        "Nice to see a pay-once CRM. My read is the real competitor here isn't other CRMs, it's the spreadsheet or Apple Notes setup people already trust. Is that the positioning you're leaning into, or are you targeting existing CRM users tired of subscriptions?"
+      ]
+    }
+  }
+]
