@@ -1,0 +1,113 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1361857",
+    "platform": "producthunt",
+    "title": "Rook-1",
+    "author": "Othmane N.",
+    "url": "https://www.producthunt.com/products/staysecure-2",
+    "updated": "2026-12-14T13:20:47-08:00",
+    "body": "Always on security agents that find + fix risks in your code",
+    "score": 1.2,
+    "ageHours": 12.1,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "B2B dev tool launch on PH, founders likely have budget and will need landing page and onboarding design help soon after launch.",
+      "potential": 6,
+      "options": [
+        "Congrats on the launch! Curious about the first-time experience: when Rook-1 finds its first real risk in someone's code, what do they see, a report, a PR, or something else? That moment seems like where trust gets won or lost.",
+        "Congrats on launching! Is the positioning aimed at small teams without a security hire, or at bigger eng orgs adding coverage on top of an existing AppSec stack? The tagline reads like it could go either way, and the answer probably changes who converts on the page."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1362421",
+    "platform": "producthunt",
+    "title": "Stoic Browser",
+    "author": "Khoa Nguyen",
+    "url": "https://www.producthunt.com/products/stoic-browser",
+    "updated": "2026-12-14T22:15:00-08:00",
+    "body": "Browser where each agent gets its own signed-in workspace",
+    "score": 1.9,
+    "ageHours": 3.2,
+    "hits": [
+      "workspace"
+    ],
+    "draft": {
+      "why": "Product Hunt launch for a dev-adjacent browser tool; makers are active in comments and a sharp question can start a conversation with a funded-feeling SaaS founder.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Quick question on the first-run experience: when someone signs in, what's the very first agent task you walk them through to get that aha moment? That's usually the make or break moment for a tool like this.",
+        "Congrats on launching! Curious how you're positioning this against people just running separate Chrome profiles. Is the real buyer a solo power user, or teams managing lots of agents at once? That answer probably changes your whole landing page story."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1361853",
+    "platform": "producthunt",
+    "title": "HeatmapSEO",
+    "author": "Bennett Black",
+    "url": "https://www.producthunt.com/products/heatmapseo",
+    "updated": "2026-12-14T13:18:14-08:00",
+    "body": "Open source Google Maps rank heatmaps for local SEO",
+    "score": 1.7,
+    "ageHours": 12.1,
+    "hits": [
+      "seo"
+    ],
+    "draft": {
+      "why": "Open source local SEO tool launching on PH; the makers are clearly builders who may need design help on positioning and UI as it grows, and PH threads attract SaaS founders.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious who you're picturing as the main user: local SEO agencies running reports for clients, or small business owners checking their own rankings? The answer changes a lot about what the first-run experience should look like.",
+        "Congrats on shipping this! Positioning question: are you leaning on 'open source' as the headline, or is the heatmap itself the hook? In my experience, buyers of SEO tools care more about the insight than the license, so I'd be curious how that framing performs today."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1362444",
+    "platform": "producthunt",
+    "title": "Stack Overflow for Agents",
+    "author": "Chris Messina",
+    "url": "https://www.producthunt.com/products/stack-overflow",
+    "updated": "2026-12-14T22:28:36-08:00",
+    "body": "Where AI agents search, share and verify what works",
+    "score": 1.4,
+    "ageHours": 3,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Timely AI developer-tool launch with an audience of technical founders, though unclear if B2B SaaS with design budget.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious how verification works when an agent says a fix works: is there a human in the loop, or do agents validate each other's answers? The trust layer feels like the make-or-break here.",
+        "Happy launch day! The name sets a clear expectation, so I'm wondering how you position against agents just asking an LLM directly. Are you betting on verified, up-to-date solutions being the thing agents can't get from a model's training data?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1361644",
+    "platform": "producthunt",
+    "title": "Krisp Voice Isolation API",
+    "author": "Rohan Chaubey",
+    "url": "https://www.producthunt.com/products/krisp",
+    "updated": "2026-12-14T10:34:07-08:00",
+    "body": "Voice Isolation API for Voice AI Agents",
+    "score": 2,
+    "ageHours": 14.9,
+    "hits": [
+      "agents",
+      "api"
+    ],
+    "draft": {
+      "why": "Launch-day comment on an API for voice AI agents, a space full of funded B2B founders who need onboarding and docs design help.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch! Who's the first customer you're building this for, call centers replacing background noise cleanup, or developers shipping voice agents from scratch? The answer changes your whole first-run experience.",
+        "Quick hypothesis, feel free to push back: positioning this as infrastructure for voice AI agents (rather than a general noise removal API) is the sharper angle, since it ties you to a buyer with budget and an urgent use case. Are you seeing signups match that intent?"
+      ]
+    }
+  }
+]
