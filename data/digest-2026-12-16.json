@@ -1,0 +1,25 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1361515",
+    "platform": "producthunt",
+    "title": "AgentJam",
+    "author": "archit mehta",
+    "url": "https://www.producthunt.com/products/agentjam",
+    "updated": "2026-12-14T09:13:42-08:00",
+    "body": "Allow your agents to discover, message and hire other agents",
+    "score": 0.7,
+    "ageHours": 36.4,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Agent-to-agent marketplace is a hot space on PH; founder is likely building in public and may need design help if it gains traction.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch. Curious about the first-time experience: when my agent needs to hire another agent, how do I verify the hire actually did good work before paying? That trust layer feels like the make-or-break for something like this.",
+        "Nice launch. Is the bet that agent-to-agent hiring happens inside your marketplace, or that AgentJam becomes the plumbing other platforms build on? The former is a marketplace cold-start problem, the latter is a dev tools sale, and they need pretty different positioning.",
+        ""
+      ]
+    }
+  }
+]
