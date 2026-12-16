@@ -1,24 +1,113 @@
 [
   {
-    "id": "tag:www.producthunt.com,2005:Post/1361515",
+    "id": "tag:www.producthunt.com,2005:Post/1361399",
     "platform": "producthunt",
-    "title": "AgentJam",
-    "author": "archit mehta",
-    "url": "https://www.producthunt.com/products/agentjam",
-    "updated": "2026-12-14T09:13:42-08:00",
-    "body": "Allow your agents to discover, message and hire other agents",
-    "score": 0.7,
-    "ageHours": 36.4,
+    "title": "viewtower.ai",
+    "author": "fmerian",
+    "url": "https://www.producthunt.com/products/viewtower-ai",
+    "updated": "2026-12-14T08:13:36-08:00",
+    "body": "Manage and Sync AI Agent Skills across your team and agents.",
+    "score": 1.1,
+    "ageHours": 52.6,
+    "hits": [
+      "agents",
+      "team"
+    ],
+    "draft": {
+      "why": "AI tooling for teams is a hot category, and if this is B2B the founders will likely need landing page and onboarding design help soon after launch.",
+      "potential": 6,
+      "options": [
+        "Congrats on the launch! Quick question: who's the primary buyer here, the eng lead setting up agents or the ops person keeping everyone's skills consistent? The answer usually changes what the first-run experience should prioritize.",
+        "Congrats on launching! Curious how you're positioning this: is it more like a package manager for agent skills (dev tool) or a shared library for the whole team (collaboration tool)? Those feel like two pretty different landing pages."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1364586",
+    "platform": "producthunt",
+    "title": "Clypy Teams",
+    "author": "Fayeed Pawaskar",
+    "url": "https://www.producthunt.com/products/clypy",
+    "updated": "2026-12-15T22:20:19-08:00",
+    "body": "Saved replies for your whole team, on every device",
+    "score": 3.2,
+    "ageHours": 14.5,
+    "hits": [
+      "teams",
+      "team"
+    ],
+    "draft": {
+      "why": "Founder launching a B2B team tool on PH; support/CS teams pay for this, and team-facing tools often need onboarding and UX help later.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious who you're picturing as the core team here: support agents living in a helpdesk, or smaller teams sharing replies across email and chat? That answer seems like it'd shape the whole first-run experience.",
+        "Happy launch day! My guess is you're positioning this against the snippets built into helpdesks like Intercom, is the bet that teams want one shared library that works everywhere instead of being locked to one tool?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1364453",
+    "platform": "producthunt",
+    "title": "Nemotron 3.5 Decision",
+    "author": "Deepak    🏆",
+    "url": "https://www.producthunt.com/products/nvidia",
+    "updated": "2026-12-15T20:39:03-08:00",
+    "body": "Intelligent Decision-Making for AI Agents",
+    "score": 1.2,
+    "ageHours": 16.2,
     "hits": [
       "agents"
     ],
     "draft": {
-      "why": "Agent-to-agent marketplace is a hot space on PH; founder is likely building in public and may need design help if it gains traction.",
+      "why": "AI agent tooling is a crowded PH category, so a sharp question about the target user could start a useful thread with a funded B2B founder.",
       "potential": 5,
       "options": [
-        "Congrats on the launch. Curious about the first-time experience: when my agent needs to hire another agent, how do I verify the hire actually did good work before paying? That trust layer feels like the make-or-break for something like this.",
-        "Nice launch. Is the bet that agent-to-agent hiring happens inside your marketplace, or that AgentJam becomes the plumbing other platforms build on? The former is a marketplace cold-start problem, the latter is a dev tools sale, and they need pretty different positioning.",
-        ""
+        "Congrats on the launch! Quick question: when an agent makes a call with this, who is the human in the loop, and what do they actually see to approve or override it? That first-run experience usually makes or breaks trust in decision tools.",
+        "Happy launch day! Curious how you're positioning this: is it for developers building agents into their own products, or for ops teams who want to supervise agents someone else built? Those feel like two pretty different buyers."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1362285",
+    "platform": "producthunt",
+    "title": "AWS Amplify",
+    "author": "Ali Spittel",
+    "url": "https://www.producthunt.com/products/aws",
+    "updated": "2026-12-14T20:33:11-08:00",
+    "body": "Fast Hosting, Postgres, and auth for web apps on AWS.",
+    "score": 0.9,
+    "ageHours": 40.2,
+    "hits": [
+      "web app"
+    ],
+    "draft": {
+      "why": "AWS-backed dev tool launch with broad founder visibility; many B2B SaaS founders browsing here have real budgets and hosting decisions ahead.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch. Curious who you picture as the ideal first user here: a solo dev spinning up a side project, or a small team migrating off something like Vercel or Supabase?",
+        "Congrats on the launch. With Postgres and auth bundled, my read is you're positioning this as a full Supabase alternative rather than just hosting. Is that the intent, and how does pricing compare for early-stage apps?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1362430",
+    "platform": "producthunt",
+    "title": "Kea by Heard Labs",
+    "author": "Zac Zuo",
+    "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+    "updated": "2026-12-14T22:21:12-08:00",
+    "body": "Your AI teammate who gets stuff done",
+    "score": 0.9,
+    "ageHours": 38.4,
+    "hits": [
+      "team"
+    ],
+    "draft": {
+      "why": "Product Hunt launch day comments get visibility from founders and other builders, and AI productivity tools are a crowded space where positioning matters, so the founders will likely engage with sharp questions.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Who do you picture as the first user who gets the most out of Kea, a solo founder juggling everything or a team adding it alongside existing tools? Curious because that choice shapes a lot of the onboarding.",
+        "Nice work shipping this. One thought framed as a question: 'your AI teammate' is a crowded category right now, so have you considered leading with the one task Kea does noticeably better than a general assistant? A specific wedge tends to convert better than the broad promise."
       ]
     }
   }
