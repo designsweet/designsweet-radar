@@ -1,0 +1,113 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1366611",
+    "platform": "producthunt",
+    "title": "Search Everything by Context.dev",
+    "author": "Ely",
+    "url": "https://www.producthunt.com/products/context-dev",
+    "updated": "2026-12-16T21:10:39-08:00",
+    "body": "One API for web, papers, news, people, and companies",
+    "score": 0.8,
+    "ageHours": 12.5,
+    "hits": [
+      "api"
+    ],
+    "draft": {
+      "why": "Launching a dev-facing search API on PH; founders building API products often need landing page and docs design help later, and PH comments are visible to many builders.",
+      "potential": 6,
+      "options": [
+        "Congrats on the launch. Curious about the first-run experience: when a developer signs up, what's the very first thing they see, and how fast can they get a real result back from the API? That moment usually decides whether they stick around.",
+        "Congrats on the launch. Genuinely curious how you're thinking about positioning: is this mainly for teams building AI agents that need live data, or for traditional apps adding search? Feels like the AI angle is the stronger story right now, so I'd love to hear how you're framing it."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1363916",
+    "platform": "producthunt",
+    "title": "EvalRouter by Kimpton",
+    "author": "Garry Tan",
+    "url": "https://www.producthunt.com/products/evalrouter-by-kimpton-2",
+    "updated": "2026-12-15T12:13:54-08:00",
+    "body": "One platform to run, compare and automate AI evals",
+    "score": 0.7,
+    "ageHours": 45.4,
+    "hits": [
+      "platform"
+    ],
+    "draft": {
+      "why": "AI eval tooling is aimed at B2B SaaS teams with budget, and launch-day goodwill with a sharp question can open a conversation.",
+      "potential": 6,
+      "options": [
+        "Congrats on the launch! Quick question: who are you picturing as the first user here, ML engineers already running evals in CI, or product teams trying to compare models before committing? The answer changes a lot about what the first-run experience should look like.",
+        "Congrats on shipping! I'm curious about positioning: is the pitch 'replace your messy spreadsheets of eval results' or 'your first eval harness'? Those feel like two pretty different buyers, and I'd guess the landing page speaks more clearly to one than the other."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1364606",
+    "platform": "producthunt",
+    "title": "SideChime",
+    "author": "Sedrak Vardanyan",
+    "url": "https://www.producthunt.com/products/sidechime",
+    "updated": "2026-12-15T22:34:33-08:00",
+    "body": "Find your next customers in social conversations",
+    "score": 2.1,
+    "ageHours": 35.1,
+    "hits": [
+      "customers",
+      "customer"
+    ],
+    "draft": {
+      "why": "PH launch of a B2B social-listening tool; founder likely has budget and a visible launch thread, decent audience of SaaS founders.",
+      "potential": 5,
+      "options": [
+        "Congrats on launching SideChime! Quick question: when someone gets their first alert, what does that moment look like? That first 'here's a real person asking for exactly what you sell' notification feels like the make-or-break experience for a tool like this.",
+        "Congrats on the launch! Curious how you're positioning this versus the big listening tools like Mention or Brand24. My guess is you're going after solo founders and small teams who want leads, not dashboards, is that the angle?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1364911",
+    "platform": "producthunt",
+    "title": "Tonen",
+    "author": "Wouter de Bres",
+    "url": "https://www.producthunt.com/products/tonen",
+    "updated": "2026-12-16T01:16:34-08:00",
+    "body": "Comments directly on your websites and prototypes",
+    "score": 1.1,
+    "ageHours": 32.4,
+    "hits": [
+      "your website"
+    ],
+    "draft": {
+      "why": "Launching a commenting/collaboration tool for websites, likely founder-led and B2B adjacent, so early design-tooling founders reading the thread could be future clients.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious who you see as the core user first: designers handing off prototypes, or clients leaving feedback on live sites? The onboarding for those two feels pretty different.",
+        "Positioning question from the outside: is this closer to a feedback layer for agencies and their clients, or an async review tool for product teams? Asking because the tagline reads broad, and picking one lane usually makes the first-run experience way easier to nail."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1364719",
+    "platform": "producthunt",
+    "title": "Aina Ring",
+    "author": "Rohan Chaubey",
+    "url": "https://www.producthunt.com/products/dune-4",
+    "updated": "2026-12-15T23:36:15-08:00",
+    "body": "AI ring that knows what you need. Control apps, agents, Mac.",
+    "score": 0.8,
+    "ageHours": 34,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Hardware launch with AI angle; founding team likely has budget, but consumer hardware isn't Ryan's B2B SaaS sweet spot",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch! Controlling apps and agents from a ring is a big promise, so I'm curious about the first ten minutes: what does setup look like, and what's the first thing a new user actually does with it?",
+        "Congrats on launching! Reading the tagline I couldn't tell if this is aimed at power users automating their Mac workflow or at everyone as a general assistant. Which one are you leading with, since the onboarding for those two audiences would look pretty different?"
+      ]
+    }
+  }
+]
