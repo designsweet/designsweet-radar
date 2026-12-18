@@ -1,0 +1,114 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1368776",
+    "platform": "producthunt",
+    "title": "Spitball",
+    "author": "nathan gonzalez",
+    "url": "https://www.producthunt.com/products/spitball",
+    "updated": "2026-12-17T21:07:35-08:00",
+    "body": "Turn team brainstorms into working prototypes",
+    "score": 1.7,
+    "ageHours": 12.2,
+    "hits": [
+      "team"
+    ],
+    "draft": {
+      "why": "Launch day on PH, team collaboration tool likely selling to product teams and agencies, decent fit if founders are present in comments",
+      "potential": 6,
+      "options": [
+        "Congrats on the launch! Quick question on the first-time experience: when a team drops in a messy brainstorm, what do they actually see in the first 60 seconds, a working prototype or a structured draft they refine?",
+        "Congrats on shipping! Curious about positioning here: are you aiming at product teams who already have designers and want speed, or at founders and PMs with no design help who need something demo-ready? Those feel like pretty different products to onboard."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1368685",
+    "platform": "producthunt",
+    "title": "Radiq",
+    "author": "Ritvik Foujdar",
+    "url": "https://www.producthunt.com/products/radiq",
+    "updated": "2026-12-17T20:11:10-08:00",
+    "body": "Radiq spots the work you repeat and builds the automation",
+    "score": 1.2,
+    "ageHours": 13.2,
+    "hits": [
+      "automation"
+    ],
+    "draft": {
+      "why": "Launch day for an automation tool; founders active in comments are likely B2B SaaS operators who may need design help.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Quick question: who's the ideal first user here, ops-heavy teams or solo founders? Curious how someone finds out which of their tasks Radiq has already spotted, that first 'aha' moment seems like the whole product.",
+        "Happy launch day! From the tagline it sounds like you're positioning against tools like Zapier by removing the setup work entirely. Is that the wedge, 'automation with zero config', or are you going after a specific niche first?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1368835",
+    "platform": "producthunt",
+    "title": "TinySearch",
+    "author": "Lily Nguyen",
+    "url": "https://www.producthunt.com/products/tinysearch",
+    "updated": "2026-12-17T21:44:34-08:00",
+    "body": "Web search API built for agents",
+    "score": 2.1,
+    "ageHours": 11.6,
+    "hits": [
+      "agents",
+      "api"
+    ],
+    "draft": {
+      "why": "Developer tool launch with a clear niche; the maker is likely a founder who may need design help later, and launch threads get founder eyeballs.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch! Who's the first user you built this for: indie hackers wiring up their own agents, or teams shipping agent features inside bigger products? The answer probably changes your pricing page a lot.",
+        "Nice to see this ship. My guess is you're positioning against \"just use a search API\" by being agent-first, is the first-time experience a drop-in endpoint swap, or is there a different mental model developers need to learn?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1367946",
+    "platform": "producthunt",
+    "title": "NanoCorp",
+    "author": "Pierre-Louis Soulié",
+    "url": "https://www.producthunt.com/products/nanocorp",
+    "updated": "2026-12-17T10:31:26-08:00",
+    "body": "AI agents that build, launch and run your online business",
+    "score": 2.4,
+    "ageHours": 22.8,
+    "hits": [
+      "agents",
+      "business"
+    ],
+    "draft": {
+      "why": "Launch-day visibility on an AI agent product could attract founder eyeballs, but the broad consumer-ish pitch and likely non-technical audience lowers the odds of a B2B SaaS design lead.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch, this is a big promise. Who's the first user you're really building for: someone starting a business from zero, or a founder who wants to hand off ops on an existing one?",
+        "Happy launch day! Curious about positioning: are you selling the agents as the product, or is the pitch more 'done-for-you business in a box'? I ask because those attract pretty different buyers and probably need different onboarding."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1368016",
+    "platform": "producthunt",
+    "title": "Snap by Brila",
+    "author": "Ivan Braun",
+    "url": "https://www.producthunt.com/products/snap-by-brila",
+    "updated": "2026-12-17T11:11:12-08:00",
+    "body": "Build a website from a single video of your business",
+    "score": 1.4,
+    "ageHours": 22.2,
+    "hits": [
+      "business"
+    ],
+    "draft": {
+      "why": "Launch day on PH gives visibility among SaaS founders, and the AI site-builder space has crowded positioning issues Ryan understands well.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch! Quick question: who's the main person you're picturing for this, a local business owner filming their shop on their phone, or someone more like an agency turning client footage into sites?",
+        "Congrats on the launch! Reading the tagline, my first guess was this is aimed at local businesses like salons and restaurants who already have video on their phones but no site at all. Is that the bet, or are you going after a different crowd?"
+      ]
+    }
+  }
+]
