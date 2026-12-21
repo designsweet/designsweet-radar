@@ -1,0 +1,112 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1373532",
+    "platform": "producthunt",
+    "title": "Cape",
+    "author": "Junior Garcia",
+    "url": "https://www.producthunt.com/products/cape-2",
+    "updated": "2026-12-20T13:28:27-08:00",
+    "body": "Visual canvas for agents + humans to design together",
+    "score": 1,
+    "ageHours": 23.3,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Launching a collaborative canvas for AI agents puts the founders in front of early-stage SaaS buyers, and thoughtful comments can surface design needs around onboarding and agent UX.",
+      "potential": 6,
+      "options": [
+        "Congrats on the launch, this looks interesting. I'm curious about the first-time experience: when a human opens a blank canvas with an agent waiting, what's the very first thing you want them to try so they get the magic moment fast?",
+        "Congrats on launching. Honest question on positioning: are you aiming at designers who want an AI partner in a familiar tool, or at founders and PMs who can't design at all and want the agent to do the heavy lifting? Those are pretty different onboarding flows and I'm curious which one you're optimizing for."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1373401",
+    "platform": "producthunt",
+    "title": "Lomra",
+    "author": "Peeranut",
+    "url": "https://www.producthunt.com/products/lomra",
+    "updated": "2026-12-20T11:49:21-08:00",
+    "body": "Local-first AI canvas for image, video, and 3D workflows",
+    "score": 1.3,
+    "ageHours": 25,
+    "hits": [
+      "workflow"
+    ],
+    "draft": {
+      "why": "Product Hunt launch with an interesting local-first angle on creative AI tooling; founders are active in comments and a thoughtful question can start a relationship, though it's a dev/creative tool rather than an obvious B2B SaaS buyer.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch. Local-first is a bold choice for canvas tools. Curious who you're picturing as the core user on day one: solo creators who care about privacy, or small studios trying to keep assets off third-party servers?",
+        "Congrats on shipping this. Quick question on the first-run experience: with image, video, and 3D all in one canvas, what's the very first thing a new user makes? Is the wedge one of those workflows done really well, with the others as expansion?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1371368",
+    "platform": "producthunt",
+    "title": "AgentWeb",
+    "author": "Andrey Marey",
+    "url": "https://www.producthunt.com/products/agentweb-3",
+    "updated": "2026-12-19T06:15:11-08:00",
+    "body": "The action layer for agents across the signed-in web",
+    "score": 0.5,
+    "ageHours": 54.6,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Founder launching an agent infrastructure product on launch day; they are clearly building for the web/app ecosystem and early traction here means potential design needs down the line (site, onboarding, docs).",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Quick question on positioning: when you say \"action layer for agents,\" who's the first user you built this for, the developer wiring agents into their app, or the end user who just wants things done for them? Those are very different first-run experiences and I'm curious which one you optimized the onboarding around.",
+        "Interesting framing with \"signed-in web.\" Am I right that the bet here is that agents hit a wall the moment they need authenticated sessions, and that's the wedge you're building the whole product around? Curious if you see AgentWeb more as infra for developers or as something end users will feel directly."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1372935",
+    "platform": "producthunt",
+    "title": "SEO MCP by Screpy",
+    "author": "Mustafa Aydemir 🌕",
+    "url": "https://www.producthunt.com/products/screpy",
+    "updated": "2026-12-20T06:19:48-08:00",
+    "body": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
+    "score": 1.2,
+    "ageHours": 30.5,
+    "hits": [
+      "seo"
+    ],
+    "draft": {
+      "why": "Launch-day comment on a dev/SEO tool; founders and SEO-tool buyers watch PH threads, some with design budgets, but it's a consumer-ish dev tool so conversion odds are middling.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch! Curious who you see as the core user here: in-house marketers who already live in ChatGPT, or agencies juggling a bunch of client sites? The first-run experience for those two is pretty different, so wondering which one you optimized onboarding for.",
+        "Nice launch! My guess is the real hook isn't 'talk to your SEO data' but catching ranking drops before traffic tanks. Is that the positioning you're betting on, more monitoring than analysis?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1373303",
+    "platform": "producthunt",
+    "title": "Raycast Agents",
+    "author": "Thomas Paul Mann",
+    "url": "https://www.producthunt.com/products/raycast",
+    "updated": "2026-12-20T10:44:55-08:00",
+    "body": "Run Claude Code and Codex in one Mac app",
+    "score": 1,
+    "ageHours": 26.1,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Visible PH launch for a dev tool, decent exposure but low fit for design work since buyers are developers, not founders with landing page problems.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch. Curious how you handle the first-run experience for someone who only uses one of the two CLIs: does the app still make sense, or does it push you to set up both before it clicks?",
+        "Congrats on shipping. Quick positioning question: are you targeting people who already juggle both Claude Code and Codex daily, or people who've been meaning to try a second agent and haven't bothered? Feels like the first group sells itself, the second needs a different pitch."
+      ]
+    }
+  }
+]
