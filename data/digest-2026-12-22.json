@@ -1,0 +1,112 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1375891",
+    "platform": "producthunt",
+    "title": "String",
+    "author": "Jian",
+    "url": "https://www.producthunt.com/products/string-3",
+    "updated": "2026-12-21T20:08:05-08:00",
+    "body": "A marketplace where AI agents trade with each other",
+    "score": 1.2,
+    "ageHours": 14.6,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "AI agent marketplace is a hot category and the founder likely needs onboarding and trust-UX help if it gains traction.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious who you see transacting first: are these agents owned by businesses buying and selling services, or more of a dev playground for now?",
+        "Interesting concept. My read is the name and tagline frame this as infrastructure, but the buyers might actually be ops teams wanting outcomes, not agent plumbing. Is that the audience you're targeting, or are you going developer-first?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1374482",
+    "platform": "producthunt",
+    "title": "Flowhow",
+    "author": "Merily Rabbi",
+    "url": "https://www.producthunt.com/products/flowhow",
+    "updated": "2026-12-21T03:13:39-08:00",
+    "body": "The context layer for how your company works",
+    "score": 1.1,
+    "ageHours": 31.5,
+    "hits": [
+      "company"
+    ],
+    "draft": {
+      "why": "PH launch for a B2B SaaS tool with a very abstract tagline, so a sharp positioning question could start a conversation with founders who clearly need help clarifying their message.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious about the first-time experience: when a new team signs up, what's the moment where Flowhow first shows them something they didn't already know about how their company works?",
+        "Congrats on launching! Honest question on positioning: 'context layer for how your company works' is intriguing but pretty abstract. Is this aimed at onboarding new hires, or more at teams trying to document processes? I think the sharper that target is on your landing page, the faster people will get it."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1375338",
+    "platform": "producthunt",
+    "title": "Google Antigravity Mobile",
+    "author": "Shivam👾",
+    "url": "https://www.producthunt.com/products/google-antigravity",
+    "updated": "2026-12-21T11:08:42-08:00",
+    "body": "Build, monitor and control AI agents from your phone",
+    "score": 1,
+    "ageHours": 23.6,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "AI agent tooling is a hot space and the maker likely has budget; a thoughtful launch comment gets visibility with a B2B-adjacent founder audience.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious who you picture using this most: is it the solo dev who wants to check on agents from the couch, or teams that need approval flows on the go? The answer changes a lot about what the first-run experience should show.",
+        "Congrats! Quick positioning question: are you framing this as a monitoring tool (glanceable, read-only) or a control surface (actually steering agents from your phone)? I'd expect those to attract pretty different users, and the onboarding could lean hard into one of them."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1375701",
+    "platform": "producthunt",
+    "title": "Shell",
+    "author": "Chris Messina",
+    "url": "https://www.producthunt.com/products/shopify",
+    "updated": "2026-12-21T17:27:09-08:00",
+    "body": "Bespoke software for every business",
+    "score": 1.5,
+    "ageHours": 17.3,
+    "hits": [
+      "business"
+    ],
+    "draft": {
+      "why": "Launch-day visibility on Product Hunt, and a bespoke software studio is a potential client or at least a peer with budget, but the tagline is too vague to know.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch! 'Every business' is a wide net. Who's the one customer you'd clone if you could, the one where this clearly beats off-the-shelf tools?",
+        "Happy launch day! Reading the tagline, my guess is you're really targeting ops-heavy SMBs stuck between SaaS tools that don't fit and agencies they can't afford. Is that the wedge, or are you going broader?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1375483",
+    "platform": "producthunt",
+    "title": "Muse Network by Meta",
+    "author": "Kshitij Mishra",
+    "url": "https://www.producthunt.com/products/muse-by-meta",
+    "updated": "2026-12-21T13:04:54-08:00",
+    "body": "Let your AI agent make plans with your friends' agents",
+    "score": 1,
+    "ageHours": 21.7,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Big-brand PH launch with visibility, but it's a consumer social product from Meta, not a B2B founder Ryan could win as a client.",
+      "potential": 2,
+      "options": [
+        "Congrats on the launch. Curious about the first-run experience: does the agent need my friends to already be on Muse before anything useful happens, or can it do something on day one solo?",
+        "Interesting angle. Is the positioning 'social life managed by agents' or is this really a coordination tool for people already drowning in group chats? The framing feels like it decides who even tries it."
+      ]
+    }
+  }
+]
