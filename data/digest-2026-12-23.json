@@ -1,0 +1,113 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1377833",
+    "platform": "producthunt",
+    "title": "Snugward",
+    "author": "Rushabh Yeole",
+    "url": "https://www.producthunt.com/products/snugward",
+    "updated": "2026-12-22T18:41:06-08:00",
+    "body": "Find leaked API keys on your Mac and clear out the junk",
+    "score": 0.8,
+    "ageHours": 16,
+    "hits": [
+      "api"
+    ],
+    "draft": {
+      "why": "B2B-ish dev tool launch with a clear security hook; PH audience is full of SaaS founders, though Snugward itself is consumer/Mac utility so client odds are moderate.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch. Curious who you built this for first: solo devs who leave keys in random dotfiles, or teams trying to keep company machines clean? The right onboarding for each feels pretty different.",
+        "Interesting positioning tension here. Are you framing this as a security tool that also cleans junk, or a Mac cleaner with a security angle? The first one probably wins more trust with devs, the second might open a bigger market."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1376710",
+    "platform": "producthunt",
+    "title": "Perplexity Search API",
+    "author": "Shruti Tripathi",
+    "url": "https://www.producthunt.com/products/perplexity-ai",
+    "updated": "2026-12-22T04:40:21-08:00",
+    "body": "Fast web search for AI agents, rebuilt on 100B+ documents",
+    "score": 1.5,
+    "ageHours": 30,
+    "hits": [
+      "agents",
+      "api"
+    ],
+    "draft": {
+      "why": "Big-name launch with a technical B2B audience; the PH thread will be full of founders and builders, though commenter fit for design work is lower.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch! Curious who you're building this for first: teams swapping out an existing search provider, or folks adding retrieval to an agent for the first time? The onboarding story for those two is pretty different.",
+        "Happy launch day! Honest question: with search APIs, most devs I know just want to know latency and pricing in the first 30 seconds. Is the plan to lead with benchmarks over the brand name, or does the Perplexity name do the selling?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1378161",
+    "platform": "producthunt",
+    "title": "Lelu",
+    "author": "Abenezer",
+    "url": "https://www.producthunt.com/products/lelu-ai",
+    "updated": "2026-12-22T22:23:35-08:00",
+    "body": "Guardrails for Claude Code, Codex and AI Agents",
+    "score": 1.2,
+    "ageHours": 12.3,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Dev-tool launch for AI agent guardrails; audience is engineers, not design buyers, so client potential is low despite the launch being on-topic for SaaS.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch! Curious who you're targeting first: solo devs running agents on side projects, or teams who need org-wide policies before they let agents touch prod? That answer probably shapes your whole onboarding flow.",
+        "Quick thought on positioning: is Lelu pitched as a safety/compliance layer for enterprises, or a developer-experience tool that makes agents safer by default? Those land very differently, and I'd bet the second one wins more early adopters."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1377893",
+    "platform": "producthunt",
+    "title": "Osaurus for iPhone and iPad",
+    "author": "Chris Messina",
+    "url": "https://www.producthunt.com/products/osaurus",
+    "updated": "2026-12-22T19:26:03-08:00",
+    "body": "Call your agents running locally and have them call you back",
+    "score": 1.2,
+    "ageHours": 15.2,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Product Hunt launch for a local agent calling app; novel concept but audience skews indie hackers and devs, not B2B SaaS founders with design budgets.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch! Curious who you built this for first: developers running their own local agents, or a broader audience? The onboarding for those two groups is pretty different.",
+        "Calling your local agents is a fun hook. Is the positioning more 'productivity tool that happens to use agents' or 'control center for power users'? My guess is the first framing gets you way more downloads, curious if that matches what you're seeing."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1373612",
+    "platform": "producthunt",
+    "title": "Browser use Permission Layer for agents",
+    "author": "Latif Alp Adur",
+    "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
+    "updated": "2026-12-20T15:08:44-08:00",
+    "body": "De-risk browser use for your agents",
+    "score": 0.5,
+    "ageHours": 67.5,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Launch-day comment on a developer-tool product aimed at agent builders; PH comments build visibility with founders even when the product itself isn't a direct design buyer.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch! Curious how the first-time setup goes for a dev integrating this: do they see a live approval prompt within minutes, or is there a lot of config before the value clicks?",
+        "Congrats on launching! Quick question on positioning: are you targeting teams already running agents in production who need guardrails, or is this more for builders still prototyping who want to ship faster without worry?"
+      ]
+    }
+  }
+]
