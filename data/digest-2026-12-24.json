@@ -1,0 +1,47 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1379819",
+    "platform": "producthunt",
+    "title": "PlainReq",
+    "author": "Suhwan Kim",
+    "url": "https://www.producthunt.com/products/plainreq",
+    "updated": "2026-12-23T17:44:01-08:00",
+    "body": "Local Git-native .http API client for VS Code & Cursor",
+    "score": 0.8,
+    "ageHours": 16.6,
+    "hits": [
+      "api"
+    ],
+    "draft": {
+      "why": "Dev-tool launch on PH, founders often need landing page and docs design help later, but the audience here skews developers not SaaS buyers.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch! Curious who you see as the core user: solo devs testing their own APIs, or teams sharing .http files in a repo? The answer changes a lot about how you'd explain the value on the page.",
+        "Nice one, happy launch day! My guess is you're positioning this against Postman's bloat rather than Bruno or REST Client, is that the wedge you're leading with?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1379389",
+    "platform": "producthunt",
+    "title": "n8n Werk",
+    "author": "Nico Lumma",
+    "url": "https://www.producthunt.com/products/n8n-io",
+    "updated": "2026-12-23T10:21:45-08:00",
+    "body": "Run coding agents and bots in one open-source workspace",
+    "score": 2.3,
+    "ageHours": 23.9,
+    "hits": [
+      "agents",
+      "workspace"
+    ],
+    "draft": {
+      "why": "Launch-day comment on an open-source dev tool; audience is developers, not B2B SaaS founders with design budgets.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch! Curious who you see as the core user: someone already deep in n8n workflows, or a developer who wants one place to run all their agents without building the plumbing themselves?",
+        "Happy launch day! My read is the strongest positioning might be as the missing control room for n8n power users rather than a general agent workspace, since that's where the switching pain is lowest. Does that match who's actually signing up?"
+      ]
+    }
+  }
+]
