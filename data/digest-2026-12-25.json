@@ -1,0 +1,47 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1381025",
+    "platform": "producthunt",
+    "title": "Vercel Drives",
+    "author": "Shivam👾",
+    "url": "https://www.producthunt.com/products/vercel",
+    "updated": "2026-12-24T08:22:47-08:00",
+    "body": "Persistent file storage for AI agents without a sandbox",
+    "score": 1,
+    "ageHours": 25.9,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Vercel launches pull big founder and developer audiences, and a sharp comment here gets visibility with B2B SaaS builders even though this is an infra tool.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch. Curious who you picture as the first user here: agent builders wiring this into production pipelines, or solo devs hacking on weekend agents? The answer probably changes what the first 5 minutes of docs should show.",
+        "Quick question on positioning: is this meant to replace the 'just spin up a bucket and hand the agent credentials' setup, or to sit alongside it? If it's the former, leading with the auth and permission story might be the strongest hook for skeptical devs."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1378677",
+    "platform": "producthunt",
+    "title": "Airgen",
+    "author": "Aakash Bhadana",
+    "url": "https://www.producthunt.com/products/airgen",
+    "updated": "2026-12-23T02:49:38-08:00",
+    "body": "Self-improving AI agent teams in your own cloud",
+    "score": 1.2,
+    "ageHours": 55.5,
+    "hits": [
+      "teams",
+      "team"
+    ],
+    "draft": {
+      "why": "AI infra launch on PH, likely a funded B2B product where positioning and first-run experience will need design help later",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch! The \"self-improving\" part is the hook for me. How does a first-time user actually see that improvement happening, is there a dashboard or log that shows what the agents learned, or is it more of a trust-us-it's-better thing?",
+        "Happy launch day! Curious who you're aiming at first. \"In your own cloud\" reads like a security-conscious enterprise buyer, but the tagline reads like dev tooling. Which one are you leading with, since those two need pretty different first-run experiences?"
+      ]
+    }
+  }
+]
