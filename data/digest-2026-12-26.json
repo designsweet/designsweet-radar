@@ -1,0 +1,24 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1382806",
+    "platform": "producthunt",
+    "title": "Google Stitch Skills",
+    "author": "Shivam👾",
+    "url": "https://www.producthunt.com/products/stitch-by-google",
+    "updated": "2026-12-25T11:48:52-08:00",
+    "body": "Give AI coding agents the power of Google Stitch",
+    "score": 1.1,
+    "ageHours": 21.5,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Launch-day visibility, but it's a dev tool audience, not founders with design budgets, so client potential is low.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch! Who's the ideal first user here: a designer hand-coding prototypes, or an engineer who wants Stitch output wired into their existing agent workflow?",
+        "Excited to see this! My read is Stitch skills turn agents into a design-to-code bridge, so is the bet that design becomes a first-class citizen in agent workflows, or more that Stitch output gets good enough to skip handoff entirely?"
+      ]
+    }
+  }
+]
