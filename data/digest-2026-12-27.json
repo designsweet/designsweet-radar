@@ -1,0 +1,47 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1383496",
+    "platform": "producthunt",
+    "title": "Reverse API Engineer",
+    "author": "Nico Lumma",
+    "url": "https://www.producthunt.com/products/reverse-api-engineer",
+    "updated": "2026-12-26T00:41:59-08:00",
+    "body": "Turn websites into typed API clients",
+    "score": 0.5,
+    "ageHours": 33.1,
+    "hits": [
+      "api"
+    ],
+    "draft": {
+      "why": "Launch day visibility to a technical founder audience, but a dev tool with no stated design need, so client potential is modest.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch. Who's the main user you're picturing: devs scraping third-party sites without docs, or teams wrapping their own legacy products? The landing page message would land differently for each.",
+        "Congrats on launching. Curious how the first-time experience works: do I paste a URL and get a client out, or is there a step where I verify the generated types match reality? That trust moment seems like the thing that makes or breaks adoption.",
+        "Hypothesis as a question: are you positioning this as a scraping alternative or as an integration tool? 'Reverse API Engineer' reads like a job title, which is memorable, but it might leave people unsure what job they're hiring it for."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1383495",
+    "platform": "producthunt",
+    "title": "T3 Code v0.1.18",
+    "author": "Nico Lumma",
+    "url": "https://www.producthunt.com/products/t3-code",
+    "updated": "2026-12-26T00:41:55-08:00",
+    "body": "Run all your coding agents from one open source app",
+    "score": 0.8,
+    "ageHours": 33.1,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Dev-tool launch with an engaged open source audience, but unlikely to convert to design clients for Ryan since the product is free and dev-focused.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch! When someone opens T3 Code for the first time, what's the first thing they see: a picker of their installed agents, or a setup flow to connect them? Curious how much onboarding friction you had to design around.",
+        "Congrats on shipping! Positioning question: are you framing this as a mission control for people already juggling multiple agents, or as an entry point for devs who haven't tried agentic coding yet? Those feel like pretty different landing pages."
+      ]
+    }
+  }
+]
