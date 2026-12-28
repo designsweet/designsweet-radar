@@ -1,0 +1,24 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1385486",
+    "platform": "producthunt",
+    "title": "visiongrep",
+    "author": "Uday",
+    "url": "https://www.producthunt.com/products/visiongrep",
+    "updated": "2026-12-27T04:51:26-08:00",
+    "body": "grep for images, built for AI agents",
+    "score": 0.8,
+    "ageHours": 33.2,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Launch-day comment on a dev tool; audience is builders and founders, some of whom run B2B SaaS, but no design problem in view.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch! Grep-for-images is a great mental model. Curious who the first user is in your head: an agent pipeline dev wiring it into a workflow, or someone exploring a local photo library by hand?",
+        "Happy launch day! The name positions this as a power tool for agents, but I wonder if the stickier early wedge is human search over screenshots and photos. Is the plan to lead with the API, or is there a lightweight UI where people feel the magic first?"
+      ]
+    }
+  }
+]
