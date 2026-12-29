@@ -1,0 +1,46 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1388722",
+    "platform": "producthunt",
+    "title": "NVIDIA Open Computer Agent (NOCA)",
+    "author": "Deepak    🏆",
+    "url": "https://www.producthunt.com/products/nvidia",
+    "updated": "2026-12-28T20:33:00-08:00",
+    "body": "Open-source AI agent for secure computer automation",
+    "score": 1.2,
+    "ageHours": 15.1,
+    "hits": [
+      "automation"
+    ],
+    "draft": {
+      "why": "High-profile launch with lots of founder eyes, but it's an open-source dev tool, not a B2B SaaS with design budget.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch! Quick question: who's the first user you had in mind for this, individual devs automating their own workflows or teams deploying agents across machines? Curious how that changes the setup experience.",
+        "How are you positioning this against the wave of browser-use and computer-use agents out there? Is the bet that 'secure and open-source' is the wedge that wins enterprise teams, or is it more about the NVIDIA ecosystem integration?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1388163",
+    "platform": "producthunt",
+    "title": "Stint Browser",
+    "author": "Vijaydeep Dhanda",
+    "url": "https://www.producthunt.com/products/stint",
+    "updated": "2026-12-28T11:52:43-08:00",
+    "body": "A headless browser in Rust for scripts, crawlers and agents",
+    "score": 1,
+    "ageHours": 23.8,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Developer tool launch, not a design buyer, but a sharp question can still get visibility with founders who build on top of it.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch. Who's the first user you built this for, people running agents in production or folks replacing Puppeteer in existing scripts? Curious because the onboarding for those two is pretty different.",
+        "Quick question on positioning: are you framing this as a faster Playwright alternative, or as infrastructure purpose-built for AI agents? Feels like the agents angle is the bigger story right now, but I could be wrong about who's actually paying."
+      ]
+    }
+  }
+]
