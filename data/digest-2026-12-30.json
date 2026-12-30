@@ -1,0 +1,68 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1389271",
+    "platform": "producthunt",
+    "title": "Ideogram Canvas",
+    "author": "Deepak    🏆",
+    "url": "https://www.producthunt.com/products/ideogram",
+    "updated": "2026-12-29T01:56:25-08:00",
+    "body": "Build reusable AI workflows for image, video and 3D",
+    "score": 1,
+    "ageHours": 37.8,
+    "hits": [
+      "workflow"
+    ],
+    "draft": {
+      "why": "AI creative tooling is a crowded launch category on PH, and the maker likely cares about positioning, so a sharp question could start a visible conversation with a funded team.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch. Curious who you picture as the core user for reusable workflows: is it solo creators building a repeatable style, or teams that need to hand off pipelines to each other? That choice changes a lot about what the first session should look like.",
+        "Nice launch. The word 'reusable' makes me think you're positioning against one-off prompt tools like Midjourney, more like Zapier for visual generation. Is that the gap you're going after, or is the reusability more about templates within a single project?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1389964",
+    "platform": "producthunt",
+    "title": "Left on README",
+    "author": "Raj",
+    "url": "https://www.producthunt.com/products/left-on-readme",
+    "updated": "2026-12-29T08:17:36-08:00",
+    "body": "See how you treat your coding agents, and what they cost",
+    "score": 0.8,
+    "ageHours": 31.4,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Dev-tool launch for tracking coding agent behavior and spend; founders of dev tools often need landing page and onboarding design help as they grow.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Curious who this is built for first: the individual dev trying to keep their own agent costs in check, or team leads who need visibility across everyone's usage? The answer changes a lot about how the first session should feel.",
+        "Fun concept. Is the hook 'you're being rude to your agents' or 'your agents are burning money'? My guess is cost is the stickier pitch for buyers, but the personality angle is more shareable. Which one are you leading with?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1388999",
+    "platform": "producthunt",
+    "title": "GitHub Copilot Automations for JetBrains",
+    "author": "Shivam👾",
+    "url": "https://www.producthunt.com/products/github-copilot",
+    "updated": "2026-12-28T23:13:40-08:00",
+    "body": "Schedule recurring AI coding tasks in JetBrains IDEs",
+    "score": 0.7,
+    "ageHours": 40.5,
+    "hits": [
+      "automation"
+    ],
+    "draft": {
+      "why": "Launch-day visibility among developer tool founders, though it's a dev tool rather than B2B SaaS with a design problem Ryan fixes.",
+      "potential": 4,
+      "options": [
+        "Congrats on the launch. Quick question: what does the first-run experience look like for someone setting up their first automation, do you ship a few templates or start from a blank slate?",
+        "Interesting niche. Are you positioning this as a personal productivity tool for individual devs, or as something teams standardize on? That choice seems like it would shape the onboarding a lot."
+      ]
+    }
+  }
+]
