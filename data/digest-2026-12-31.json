@@ -1,0 +1,24 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1392298",
+    "platform": "producthunt",
+    "title": "0security",
+    "author": "Nico Lumma",
+    "url": "https://www.producthunt.com/products/0security",
+    "updated": "2026-12-30T09:01:50-08:00",
+    "body": "Open source AI agents that find and fix security holes",
+    "score": 0.9,
+    "ageHours": 26.5,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Open source security tooling for developers, not B2B SaaS founders, so low client potential, but a launch-day comment keeps Ryan visible.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch! Who are you picturing as the first user here: solo devs shipping side projects, or security-minded teams at startups? That answer probably shapes a lot about how the onboarding should feel.",
+        "Congrats on launching! Curious how you're positioning this against devs just pasting code into an LLM for a security check. Is the pitch that your agents find things a general model misses, or that the fixes are the real product?"
+      ]
+    }
+  }
+]
