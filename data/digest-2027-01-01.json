@@ -1,0 +1,113 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1394070",
+    "platform": "producthunt",
+    "title": "Graphify",
+    "author": "Nico Lumma",
+    "url": "https://www.producthunt.com/products/graphify-4",
+    "updated": "2026-12-31T08:40:49-08:00",
+    "body": "Shared context for your team and AI coding agents",
+    "score": 2.2,
+    "ageHours": 26.8,
+    "hits": [
+      "agents",
+      "team"
+    ],
+    "draft": {
+      "why": "Dev tool launch on PH; founders behind team tooling often have budget and need landing page and onboarding design help.",
+      "potential": 6,
+      "options": [
+        "Congrats on the launch! Curious who this is aimed at first: a team lead setting up shared context for the humans, or the person wiring up AI agents and wanting the docs to actually get used? The answer probably changes your landing page more than anything.",
+        "Congrats on launching! My guess is the tricky part is positioning: is Graphify a knowledge base that happens to feed agents, or agent infrastructure that humans also read? Wondering which framing has resonated more with early users."
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1393934",
+    "platform": "producthunt",
+    "title": "Omi TeamUp",
+    "author": "Om Prakash Sahoo",
+    "url": "https://www.producthunt.com/products/omi-teamup",
+    "updated": "2026-12-31T06:42:42-08:00",
+    "body": "AI teammates with their own computer",
+    "score": 1.2,
+    "ageHours": 28.7,
+    "hits": [
+      "team"
+    ],
+    "draft": {
+      "why": "PH launch with B2B angle, founders reading comments could become clients, but AI agent space is crowded and budget is unclear",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch. Curious who you're picturing as the first user here: is this for solo founders who want an extra pair of hands, or for teams that want to hand off whole workflows? The answer changes a lot about how the first session should feel.",
+        "Happy launch day! Honest question on positioning: giving each AI teammate its own computer suggests autonomy, but 'teammates' suggests collaboration. Which one do you lean into in the first-run experience, since that's what decides if someone sticks around?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1394449",
+    "platform": "producthunt",
+    "title": "Hum",
+    "author": "Albert G.",
+    "url": "https://www.producthunt.com/products/hum-9",
+    "updated": "2026-12-31T14:43:33-08:00",
+    "body": "Let your agents talk to each other",
+    "score": 1.1,
+    "ageHours": 20.7,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "AI agent tooling is a hot space with funded B2B founders reading PH comments, and a sharp question can start a conversation with the team.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Quick question: when someone sets up Hum for the first time, what's the moment where they actually see two agents talking? Curious how much config stands between signup and that first aha.",
+        "Congrats on launching! I'm curious how you're positioning this: is Hum for dev teams already running multi-agent setups, or are you betting on non-technical folks who want agents to coordinate without touching orchestration code?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1394072",
+    "platform": "producthunt",
+    "title": "Lucebox",
+    "author": "Nico Lumma",
+    "url": "https://www.producthunt.com/products/lucebox",
+    "updated": "2026-12-31T08:40:55-08:00",
+    "body": "Run your coding agents on a box under your desk",
+    "score": 0.9,
+    "ageHours": 26.8,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Dev-tool launch with an unusual angle (local hardware for coding agents); founders on PH often need landing page and positioning help, though this skews consumer/hobbyist rather than B2B SaaS.",
+      "potential": 5,
+      "options": [
+        "Congrats on the launch! Genuinely curious about who this is for first: is the buyer a solo dev who wants agents running overnight without cloud bills, or teams worried about code never leaving the building? Those feel like pretty different pitches.",
+        "Nice one, launching on hardware is bold. My guess is your strongest hook is the privacy angle for companies that can't send repos to cloud agents, is that the bet, or is this more of a homelab enthusiast play?"
+      ]
+    }
+  },
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1390358",
+    "platform": "producthunt",
+    "title": "Metal",
+    "author": "Tadhg",
+    "url": "https://www.producthunt.com/products/metal-3",
+    "updated": "2026-12-29T12:27:57-08:00",
+    "body": "Run coding agents in parallel on your Mac",
+    "score": 0.5,
+    "ageHours": 71,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Dev tool launch with a technically savvy but low-budget-for-design audience, so client potential is limited despite decent visibility.",
+      "potential": 3,
+      "options": [
+        "Congrats on the launch! Curious how you surface what's happening across parallel agents. When I've got multiple processes running at once, the hardest part is knowing which one needs my attention. How does Metal handle that?",
+        "Congrats on shipping! Wondering about positioning: is this aimed at solo devs who want a personal fleet of agents, or teams coordinating agent work together? The answer probably changes a lot about what the first-run experience should show."
+      ]
+    }
+  }
+]
