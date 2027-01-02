@@ -1,0 +1,24 @@
+[
+  {
+    "id": "tag:www.producthunt.com,2005:Post/1395915",
+    "platform": "producthunt",
+    "title": "Fluid",
+    "author": "Nico Lumma",
+    "url": "https://www.producthunt.com/products/fluid-8",
+    "updated": "2027-01-01T14:31:46-08:00",
+    "body": "GPU machines for AI agents that you can pause and fork",
+    "score": 1.1,
+    "ageHours": 19.4,
+    "hits": [
+      "agents"
+    ],
+    "draft": {
+      "why": "Dev infra launch, technical founders with budget could be reading, but no design problem on display so odds are modest.",
+      "potential": 5,
+      "options": [
+        "Pausing and forking a GPU session is a genuinely new mental model for most people. What does the first five minutes look like for a new user, do they fork an existing example or start from a blank machine?",
+        "Interesting framing. Are you positioning this as a dev environment for people building agents, or more as runtime infrastructure for agents already in production? The tagline reads like the first, but 'pause and fork' feels most valuable in the second."
+      ]
+    }
+  }
+]
